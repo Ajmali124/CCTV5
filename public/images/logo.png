@@ -1,0 +1,1728 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+	<link rel="pingback" href="https://panatech.pk/xmlrpc.php">
+
+	<title>Page not found &#8211; Panatech International</title>
+<style id="wpforms-css-vars-root">
+				:root {
+				--wpforms-field-border-radius: 3px;
+--wpforms-field-border-style: solid;
+--wpforms-field-border-size: 1px;
+--wpforms-field-background-color: #ffffff;
+--wpforms-field-border-color: rgba( 0, 0, 0, 0.25 );
+--wpforms-field-border-color-spare: rgba( 0, 0, 0, 0.25 );
+--wpforms-field-text-color: rgba( 0, 0, 0, 0.7 );
+--wpforms-field-menu-color: #ffffff;
+--wpforms-label-color: rgba( 0, 0, 0, 0.85 );
+--wpforms-label-sublabel-color: rgba( 0, 0, 0, 0.55 );
+--wpforms-label-error-color: #d63637;
+--wpforms-button-border-radius: 3px;
+--wpforms-button-border-style: none;
+--wpforms-button-border-size: 1px;
+--wpforms-button-background-color: #066aab;
+--wpforms-button-border-color: #066aab;
+--wpforms-button-text-color: #ffffff;
+--wpforms-page-break-color: #066aab;
+--wpforms-background-image: none;
+--wpforms-background-position: center center;
+--wpforms-background-repeat: no-repeat;
+--wpforms-background-size: cover;
+--wpforms-background-width: 100px;
+--wpforms-background-height: 100px;
+--wpforms-background-color: rgba( 0, 0, 0, 0 );
+--wpforms-background-url: none;
+--wpforms-container-padding: 0px;
+--wpforms-container-border-style: none;
+--wpforms-container-border-width: 1px;
+--wpforms-container-border-color: #000000;
+--wpforms-container-border-radius: 3px;
+--wpforms-field-size-input-height: 43px;
+--wpforms-field-size-input-spacing: 15px;
+--wpforms-field-size-font-size: 16px;
+--wpforms-field-size-line-height: 19px;
+--wpforms-field-size-padding-h: 14px;
+--wpforms-field-size-checkbox-size: 16px;
+--wpforms-field-size-sublabel-spacing: 5px;
+--wpforms-field-size-icon-size: 1;
+--wpforms-label-size-font-size: 16px;
+--wpforms-label-size-line-height: 19px;
+--wpforms-label-size-sublabel-font-size: 14px;
+--wpforms-label-size-sublabel-line-height: 17px;
+--wpforms-button-size-font-size: 17px;
+--wpforms-button-size-height: 41px;
+--wpforms-button-size-padding-h: 15px;
+--wpforms-button-size-margin-top: 10px;
+--wpforms-container-shadow-size-box-shadow: none;
+			}
+			</style><script type="text/template" id="tmpl-variation-template">
+	<div class="woocommerce-variation-description">{{{ data.variation.variation_description }}}</div>
+	<div class="woocommerce-variation-price">{{{ data.variation.price_html }}}</div>
+	<div class="woocommerce-variation-availability">{{{ data.variation.availability_html }}}</div>
+</script>
+<script type="text/template" id="tmpl-unavailable-variation-template">
+	<p role="alert">Sorry, this product is unavailable. Please choose a different combination.</p>
+</script>
+<meta name='robots' content='max-image-preview:large' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	<link rel="alternate" type="application/rss+xml" title="Panatech International &raquo; Feed" href="https://panatech.pk/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Panatech International &raquo; Comments Feed" href="https://panatech.pk/comments/feed/" />
+
+<link rel='stylesheet' id='berocket_products_label_style-css' href='https://panatech.pk/wp-content/plugins/advanced-product-labels-for-woocommerce/css/frontend.css?ver=1.2.9.3' type='text/css' media='all' />
+<style id='berocket_products_label_style-inline-css' type='text/css'>
+
+        .berocket_better_labels:before,
+        .berocket_better_labels:after {
+            clear: both;
+            content: " ";
+            display: block;
+        }
+        .berocket_better_labels.berocket_better_labels_image {
+            position: absolute!important;
+            top: 0px!important;
+            bottom: 0px!important;
+            left: 0px!important;
+            right: 0px!important;
+            pointer-events: none;
+        }
+        .berocket_better_labels.berocket_better_labels_image * {
+            pointer-events: none;
+        }
+        .berocket_better_labels.berocket_better_labels_image img,
+        .berocket_better_labels.berocket_better_labels_image .fa,
+        .berocket_better_labels.berocket_better_labels_image .berocket_color_label,
+        .berocket_better_labels.berocket_better_labels_image .berocket_image_background,
+        .berocket_better_labels .berocket_better_labels_line .br_alabel,
+        .berocket_better_labels .berocket_better_labels_line .br_alabel span {
+            pointer-events: all;
+        }
+        .berocket_better_labels .berocket_color_label,
+        .br_alabel .berocket_color_label {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+        .berocket_better_labels .berocket_better_labels_position_left {
+            text-align:left;
+            float: left;
+            clear: left;
+        }
+        .berocket_better_labels .berocket_better_labels_position_center {
+            text-align:center;
+        }
+        .berocket_better_labels .berocket_better_labels_position_right {
+            text-align:right;
+            float: right;
+            clear: right;
+        }
+        .berocket_better_labels.berocket_better_labels_label {
+            clear: both
+        }
+        .berocket_better_labels .berocket_better_labels_line {
+            line-height: 1px;
+        }
+        .berocket_better_labels.berocket_better_labels_label .berocket_better_labels_line {
+            clear: none;
+        }
+        .berocket_better_labels .berocket_better_labels_position_left .berocket_better_labels_line {
+            clear: left;
+        }
+        .berocket_better_labels .berocket_better_labels_position_right .berocket_better_labels_line {
+            clear: right;
+        }
+        .berocket_better_labels .berocket_better_labels_line .br_alabel {
+            display: inline-block;
+            position: relative;
+            top: 0!important;
+            left: 0!important;
+            right: 0!important;
+            line-height: 1px;
+        }.berocket_better_labels .berocket_better_labels_position {
+                display: flex;
+                flex-direction: column;
+            }
+            .berocket_better_labels .berocket_better_labels_position.berocket_better_labels_position_left {
+                align-items: start;
+            }
+            .berocket_better_labels .berocket_better_labels_position.berocket_better_labels_position_right {
+                align-items: end;
+            }
+            .rtl .berocket_better_labels .berocket_better_labels_position.berocket_better_labels_position_left {
+                align-items: end;
+            }
+            .rtl .berocket_better_labels .berocket_better_labels_position.berocket_better_labels_position_right {
+                align-items: start;
+            }
+            .berocket_better_labels .berocket_better_labels_position.berocket_better_labels_position_center {
+                align-items: center;
+            }
+            .berocket_better_labels .berocket_better_labels_position .berocket_better_labels_inline {
+                display: flex;
+                align-items: start;
+            }
+</style>
+<style id='wp-block-library-inline-css' type='text/css'>
+:root{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,161;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px;--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color)}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}.has-text-align-center{text-align:center}.has-text-align-left{text-align:left}.has-text-align-right{text-align:right}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-wrap:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+</style>
+<link rel='stylesheet' id='gutenkit-frontend-common-css' href='https://panatech.pk/wp-content/plugins/gutenkit-blocks-addon/build/gutenkit/frontend-common.css?ver=a28538744097629e283d' type='text/css' media='all' />
+<link rel='stylesheet' id='popup-builder-block-global-css' href='https://panatech.pk/wp-content/plugins/popup-builder-block/build/popup/global.css?ver=2.2.3' type='text/css' media='all' />
+<link rel='stylesheet' id='sr7css-css' href='//panatech.pk/wp-content/plugins/revslider/public/css/sr7.css?ver=6.7.38' type='text/css' media='all' />
+<style id='woocommerce-inline-inline-css' type='text/css'>
+.woocommerce form .form-row .required { visibility: visible; }
+</style>
+<link rel='stylesheet' id='xs-front-style-css' href='https://panatech.pk/wp-content/plugins/wp-social/assets/css/frontend.css?ver=3.1.4' type='text/css' media='all' />
+<link rel='stylesheet' id='xs_login_font_login_css-css' href='https://panatech.pk/wp-content/plugins/wp-social/assets/css/font-icon.css?ver=3.1.4' type='text/css' media='all' />
+<link rel='stylesheet' id='gutenkit-third-party-editor-compatibility-css' href='https://panatech.pk/wp-content/plugins/popup-builder-block/build/compatibility/frontend.css?ver=3d448a7df93bfa355643' type='text/css' media='all' />
+<link rel='stylesheet' id='cute-alert-css' href='https://panatech.pk/wp-content/plugins/metform/public/assets/lib/cute-alert/style.css?ver=4.0.6' type='text/css' media='all' />
+<link rel='stylesheet' id='text-editor-style-css' href='https://panatech.pk/wp-content/plugins/metform/public/assets/css/text-editor.css?ver=4.0.6' type='text/css' media='all' />
+<link rel='stylesheet' id='wur_content_css-css' href='https://panatech.pk/wp-content/plugins/wp-ultimate-review/assets/public/css/content-page.css?ver=2.3.8' type='text/css' media='all' />
+<link rel='stylesheet' id='dashicons-css' href='https://panatech.pk/wp-includes/css/dashicons.min.css?ver=6.8.3' type='text/css' media='all' />
+<link rel='stylesheet' id='jetwoo-widgets-for-elementor-css' href='https://panatech.pk/wp-content/plugins/jetwoo-widgets-for-elementor/assets/css/jet-woo-widgets.css?ver=1.1.9' type='text/css' media='all' />
+<style id='jetwoo-widgets-for-elementor-inline-css' type='text/css'>
+@font-face {
+			font-family: "WooCommerce";
+			src: url("https://panatech.pk/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.eot");
+			src: url("https://panatech.pk/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.eot?#iefix") format("embedded-opentype"),
+				url("https://panatech.pk/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff") format("woff"),
+				url("https://panatech.pk/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.ttf") format("truetype"),
+				url("https://panatech.pk/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.svg#WooCommerce") format("svg");
+			font-weight: normal;
+			font-style: normal;
+			}
+</style>
+<link rel='stylesheet' id='elementor-frontend-css' href='https://panatech.pk/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=3.33.4' type='text/css' media='all' />
+<link rel='stylesheet' id='widget-divider-css' href='https://panatech.pk/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=3.33.4' type='text/css' media='all' />
+<link rel='stylesheet' id='widget-image-css' href='https://panatech.pk/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=3.33.4' type='text/css' media='all' />
+<link rel='stylesheet' id='widget-heading-css' href='https://panatech.pk/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=3.33.4' type='text/css' media='all' />
+<link rel='stylesheet' id='e-animation-shrink-css' href='https://panatech.pk/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-shrink.min.css?ver=3.33.4' type='text/css' media='all' />
+<link rel='stylesheet' id='widget-social-icons-css' href='https://panatech.pk/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.33.4' type='text/css' media='all' />
+<link rel='stylesheet' id='e-apple-webkit-css' href='https://panatech.pk/wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css?ver=3.33.4' type='text/css' media='all' />
+<link rel='stylesheet' id='widget-icon-list-css' href='https://panatech.pk/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=3.33.4' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-icons-css' href='https://panatech.pk/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.44.0' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-post-7-css' href='https://panatech.pk/wp-content/uploads/elementor/css/post-7.css?ver=1772480921' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-post-510-css' href='https://panatech.pk/wp-content/uploads/elementor/css/post-510.css?ver=1772480922' type='text/css' media='all' />
+<link rel='stylesheet' id='fkcart-style-css' href='https://panatech.pk/wp-content/plugins/cart-for-woocommerce/assets/css/style.min.css?ver=1.9.1' type='text/css' media='all' />
+<style id='fkcart-style-inline-css' type='text/css'>
+
+		:root {
+			--fkcart-primary-bg-color: #ef8423;
+			--fkcart-primary-font-color: #ffffff;
+			--fkcart-primary-text-color: #353030;
+			--fkcart-secondary-text-color: #82838E;
+			--fkcart-strike-through-price-text-color: #E15334;
+			--fkcart-saving-text-price-color: #5BA238;
+			--fkcart-coupon-text-price-color: #5BA238;
+			--fkcart-accent-color: #0170b9;
+			--fkcart-border-color: #DEDFEA;
+			--fkcart-error-color: #B00C0C;
+			--fkcart-error-bg-color: #FFF0F0;
+			--fkcart-reward-color: #f1b51e;
+			
+			--fkcart-progress-bar-icon-color: #353030;
+			--fkcart-progress-bar-active-icon-color: #ffffff;
+			--fkcart-progress-bar-bg-color-active-icon: #2DA815;
+			--fkcart-progress-bar-active-color: #2DA815;
+			
+			--fkcart-bg-color: #ffffff;
+			--fkcart-slider-desktop-width: 420px;
+			--fkcart-slider-mobile-width: 100%;
+			--fkcart-animation-duration: 0.4s;
+			--fkcart-panel-color:#f9f9ff;
+			--fkcart-color-black: #000000;
+			--fkcart-success-color: #5BA238;
+			--fkcart-success-bg-color: #EFF6EB;
+			--fkcart-toggle-bg-color: #ffffff;
+			--fkcart-toggle-icon-color: #000000;
+			--fkcart-toggle-count-bg-color: #ef8423;
+			--fkcart-toggle-count-font-color: #ffffff;
+			--fkcart-progressbar-active-color: #0170b9;
+			
+			--fkcart-toggle-border-radius: 50%;
+			--fkcart-toggle-size: 25;
+			--fkcart-border-radius: 8px; 
+			--fkcart-menu-icon-size: 30px;
+			--fkcart-menu-text-size: 14px;
+		}
+</style>
+<link rel='stylesheet' id='elementor-icons-ekiticons-css' href='https://panatech.pk/wp-content/plugins/elementskit-lite/modules/elementskit-icon-pack/assets/css/ekiticons.css?ver=3.7.3' type='text/css' media='all' />
+<link rel='stylesheet' id='ekit-widget-styles-css' href='https://panatech.pk/wp-content/plugins/elementskit-lite/widgets/init/assets/css/widget-styles.css?ver=3.7.3' type='text/css' media='all' />
+<link rel='stylesheet' id='ekit-responsive-css' href='https://panatech.pk/wp-content/plugins/elementskit-lite/widgets/init/assets/css/responsive.css?ver=3.7.3' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-style-base-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/base.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-helpers-wpb-elem-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/helpers-wpb-elem.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-page-404-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/page-404.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-revolution-slider-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/int-rev-slider.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-woo-payments-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/int-woo-payments.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-elementor-base-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/int-elem-base.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-elementor-pro-base-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/int-elementor-pro.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-woocommerce-base-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/woocommerce-base.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-mod-star-rating-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/mod-star-rating.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-woocommerce-block-notices-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/woo-mod-block-notices.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-wp-blocks-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/wp-blocks.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-header-base-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/header-base.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-mod-tools-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/mod-tools.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-header-elements-base-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/header-el-base.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-social-icons-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/el-social-icons.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-header-search-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/header-el-search.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-header-search-form-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/header-el-search-form.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-wd-search-form-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/wd-search-form.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-wd-search-results-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/wd-search-results.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-wd-search-dropdown-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/wd-search-dropdown.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-wd-search-cat-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/wd-search-cat.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-button-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/el-button.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-header-my-account-dropdown-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/header-el-my-account-dropdown.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-woo-mod-login-form-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/woo-mod-login-form.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-header-my-account-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/header-el-my-account.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-header-mobile-nav-dropdown-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/header-el-mobile-nav-dropdown.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-header-cart-side-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/header-el-cart-side.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-woo-mod-quantity-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/woo-mod-quantity.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-header-cart-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/header-el-cart.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-widget-shopping-cart-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/woo-widget-shopping-cart.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-widget-product-list-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/woo-widget-product-list.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-widget-collapse-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/opt-widget-collapse.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-footer-base-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/footer-base.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-scroll-top-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/opt-scrolltotop.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wd-bottom-toolbar-css' href='https://panatech.pk/wp-content/themes/woodmart/css/parts/opt-bottom-toolbar.min.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='xts-style-theme_settings_default-css' href='https://panatech.pk/wp-content/uploads/2025/12/xts-theme_settings_default-1765280432.css?ver=8.2.7' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-gf-roboto-css' href='https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=swap' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-gf-robotoslab-css' href='https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=swap' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-icons-shared-0-css' href='https://panatech.pk/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.min.css?ver=5.15.3' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-icons-fa-brands-css' href='https://panatech.pk/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.min.css?ver=5.15.3' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-icons-fa-regular-css' href='https://panatech.pk/wp-content/plugins/elementor/assets/lib/font-awesome/css/regular.min.css?ver=5.15.3' type='text/css' media='all' />
+<script type="text/javascript" src="https://panatech.pk/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script type="text/javascript" src="//panatech.pk/wp-content/plugins/revslider/public/js/libs/tptools.js?ver=6.7.38" id="tp-tools-js" async="async" data-wp-strategy="async"></script>
+<script type="text/javascript" src="//panatech.pk/wp-content/plugins/revslider/public/js/sr7.js?ver=6.7.38" id="sr7-js" async="async" data-wp-strategy="async"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.10.4.3" id="wc-jquery-blockui-js" defer="defer" data-wp-strategy="defer"></script>
+<script type="text/javascript" id="wc-add-to-cart-js-extra">
+/* <![CDATA[ */
+var wc_add_to_cart_params = {"ajax_url":"\/wp-admin\/admin-ajax.php","wc_ajax_url":"\/?wc-ajax=%%endpoint%%","i18n_view_cart":"View cart","cart_url":"https:\/\/panatech.pk\/cart\/","is_cart":"","cart_redirect_after_add":"no"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=10.4.3" id="wc-add-to-cart-js" defer="defer" data-wp-strategy="defer"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.10.4.3" id="wc-js-cookie-js" defer="defer" data-wp-strategy="defer"></script>
+<script type="text/javascript" id="woocommerce-js-extra">
+/* <![CDATA[ */
+var woocommerce_params = {"ajax_url":"\/wp-admin\/admin-ajax.php","wc_ajax_url":"\/?wc-ajax=%%endpoint%%","i18n_password_show":"Show password","i18n_password_hide":"Hide password"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=10.4.3" id="woocommerce-js" defer="defer" data-wp-strategy="defer"></script>
+<script type="text/javascript" id="xs_front_main_js-js-extra">
+/* <![CDATA[ */
+var rest_config = {"rest_url":"https:\/\/panatech.pk\/wp-json\/","nonce":"f5c3d381af","insta_enabled":""};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/wp-social/assets/js/front-main.js?ver=3.1.4" id="xs_front_main_js-js"></script>
+<script type="text/javascript" id="WCPAY_ASSETS-js-extra">
+/* <![CDATA[ */
+var wcpayAssets = {"url":"https:\/\/panatech.pk\/wp-content\/plugins\/woocommerce-payments\/dist\/"};
+/* ]]> */
+</script>
+<script type="text/javascript" id="xs_social_custom-js-extra">
+/* <![CDATA[ */
+var rest_api_conf = {"siteurl":"https:\/\/panatech.pk","nonce":"f5c3d381af","root":"https:\/\/panatech.pk\/wp-json\/"};
+var wsluFrontObj = {"resturl":"https:\/\/panatech.pk\/wp-json\/","rest_nonce":"f5c3d381af"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/wp-social/assets/js/social-front.js?ver=3.1.4" id="xs_social_custom-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/wp-ultimate-review/assets/public/script/content-page.js?ver=2.3.8" id="wur_review_content_script-js"></script>
+<script type="text/javascript" id="wc-single-product-js-extra">
+/* <![CDATA[ */
+var wc_single_product_params = {"i18n_required_rating_text":"Please select a rating","i18n_rating_options":["1 of 5 stars","2 of 5 stars","3 of 5 stars","4 of 5 stars","5 of 5 stars"],"i18n_product_gallery_trigger_text":"View full-screen image gallery","review_rating_required":"yes","flexslider":{"rtl":false,"animation":"slide","smoothHeight":true,"directionNav":false,"controlNav":"thumbnails","slideshow":false,"animationSpeed":500,"animationLoop":false,"allowOneSlide":false},"zoom_enabled":"","zoom_options":[],"photoswipe_enabled":"","photoswipe_options":{"shareEl":false,"closeOnScroll":false,"history":false,"hideAnimationDuration":0,"showAnimationDuration":0},"flexslider_enabled":""};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/woocommerce/assets/js/frontend/single-product.min.js?ver=10.4.3" id="wc-single-product-js" defer="defer" data-wp-strategy="defer"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-includes/js/underscore.min.js?ver=1.13.7" id="underscore-js"></script>
+<script type="text/javascript" id="wp-util-js-extra">
+/* <![CDATA[ */
+var _wpUtilSettings = {"ajax":{"url":"\/wp-admin\/admin-ajax.php"}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://panatech.pk/wp-includes/js/wp-util.min.js?ver=6.8.3" id="wp-util-js"></script>
+<script type="text/javascript" id="wc-add-to-cart-variation-js-extra">
+/* <![CDATA[ */
+var wc_add_to_cart_variation_params = {"wc_ajax_url":"\/?wc-ajax=%%endpoint%%","i18n_no_matching_variations_text":"Sorry, no products matched your selection. Please choose a different combination.","i18n_make_a_selection_text":"Please select some product options before adding this product to your cart.","i18n_unavailable_text":"Sorry, this product is unavailable. Please choose a different combination.","i18n_reset_alert_text":"Your selection has been reset. Please select some product options before adding this product to your cart."};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart-variation.min.js?ver=10.4.3" id="wc-add-to-cart-variation-js" defer="defer" data-wp-strategy="defer"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/global/scrollBar.min.js?ver=8.2.7" id="wd-scrollbar-js"></script>
+<link rel="https://api.w.org/" href="https://panatech.pk/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://panatech.pk/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.8.3" />
+<meta name="generator" content="WooCommerce 10.4.3" />
+<style>.product .images {position: relative;}</style><script type='text/javascript'>var breakpoints = [{"label":"Desktop","slug":"Desktop","value":"base","direction":"max","isActive":true,"isRequired":true},{"label":"Tablet","slug":"Tablet","value":"1024","direction":"max","isActive":true,"isRequired":true},{"label":"Mobile","slug":"Mobile","value":"767","direction":"max","isActive":true,"isRequired":true}];</script>					<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+										<noscript><style>.woocommerce-product-gallery{ opacity: 1 !important; }</style></noscript>
+	<meta name="generator" content="Elementor 3.33.4; features: additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+			<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+<meta name="generator" content="Powered by Slider Revolution 6.7.38 - responsive, Mobile-Friendly Slider Plugin for WordPress with comfortable drag and drop interface." />
+<script>
+	window._tpt			??= {};
+	window.SR7			??= {};
+	_tpt.R				??= {};
+	_tpt.R.fonts		??= {};
+	_tpt.R.fonts.customFonts??= {};
+	SR7.devMode			=  false;
+	SR7.F 				??= {};
+	SR7.G				??= {};
+	SR7.LIB				??= {};
+	SR7.E				??= {};
+	SR7.E.gAddons		??= {};
+	SR7.E.php 			??= {};
+	SR7.E.nonce			= 'be0bc65013';
+	SR7.E.ajaxurl		= 'https://panatech.pk/wp-admin/admin-ajax.php';
+	SR7.E.resturl		= 'https://panatech.pk/wp-json/';
+	SR7.E.slug_path		= 'revslider/revslider.php';
+	SR7.E.slug			= 'revslider';
+	SR7.E.plugin_url	= 'https://panatech.pk/wp-content/plugins/revslider/';
+	SR7.E.wp_plugin_url = 'https://panatech.pk/wp-content/plugins/';
+	SR7.E.revision		= '6.7.38';
+	SR7.E.fontBaseUrl	= '';
+	SR7.G.breakPoints 	= [1240,1024,778,480];
+	SR7.G.fSUVW 		= false;
+	SR7.E.modules 		= ['module','page','slide','layer','draw','animate','srtools','canvas','defaults','carousel','navigation','media','modifiers','migration'];
+	SR7.E.libs 			= ['WEBGL'];
+	SR7.E.css 			= ['csslp','cssbtns','cssfilters','cssnav','cssmedia'];
+	SR7.E.resources		= {};
+	SR7.E.ytnc			= false;
+	SR7.JSON			??= {};
+/*! Slider Revolution 7.0 - Page Processor */
+!function(){"use strict";window.SR7??={},window._tpt??={},SR7.version="Slider Revolution 6.7.16",_tpt.getMobileZoom=()=>_tpt.is_mobile?document.documentElement.clientWidth/window.innerWidth:1,_tpt.getWinDim=function(t){_tpt.screenHeightWithUrlBar??=window.innerHeight;let e=SR7.F?.modal?.visible&&SR7.M[SR7.F.module.getIdByAlias(SR7.F.modal.requested)];_tpt.scrollBar=window.innerWidth!==document.documentElement.clientWidth||e&&window.innerWidth!==e.c.module.clientWidth,_tpt.winW=_tpt.getMobileZoom()*window.innerWidth-(_tpt.scrollBar||"prepare"==t?_tpt.scrollBarW??_tpt.mesureScrollBar():0),_tpt.winH=_tpt.getMobileZoom()*window.innerHeight,_tpt.winWAll=document.documentElement.clientWidth},_tpt.getResponsiveLevel=function(t,e){return SR7.G.fSUVW?_tpt.closestGE(t,window.innerWidth):_tpt.closestGE(t,_tpt.winWAll)},_tpt.mesureScrollBar=function(){let t=document.createElement("div");return t.className="RSscrollbar-measure",t.style.width="100px",t.style.height="100px",t.style.overflow="scroll",t.style.position="absolute",t.style.top="-9999px",document.body.appendChild(t),_tpt.scrollBarW=t.offsetWidth-t.clientWidth,document.body.removeChild(t),_tpt.scrollBarW},_tpt.loadCSS=async function(t,e,s){return s?_tpt.R.fonts.required[e].status=1:(_tpt.R[e]??={},_tpt.R[e].status=1),new Promise(((i,n)=>{if(_tpt.isStylesheetLoaded(t))s?_tpt.R.fonts.required[e].status=2:_tpt.R[e].status=2,i();else{const o=document.createElement("link");o.rel="stylesheet";let l="text",r="css";o["type"]=l+"/"+r,o.href=t,o.onload=()=>{s?_tpt.R.fonts.required[e].status=2:_tpt.R[e].status=2,i()},o.onerror=()=>{s?_tpt.R.fonts.required[e].status=3:_tpt.R[e].status=3,n(new Error(`Failed to load CSS: ${t}`))},document.head.appendChild(o)}}))},_tpt.addContainer=function(t){const{tag:e="div",id:s,class:i,datas:n,textContent:o,iHTML:l}=t,r=document.createElement(e);if(s&&""!==s&&(r.id=s),i&&""!==i&&(r.className=i),n)for(const[t,e]of Object.entries(n))"style"==t?r.style.cssText=e:r.setAttribute(`data-${t}`,e);return o&&(r.textContent=o),l&&(r.innerHTML=l),r},_tpt.collector=function(){return{fragment:new DocumentFragment,add(t){var e=_tpt.addContainer(t);return this.fragment.appendChild(e),e},append(t){t.appendChild(this.fragment)}}},_tpt.isStylesheetLoaded=function(t){let e=t.split("?")[0];return Array.from(document.querySelectorAll('link[rel="stylesheet"], link[rel="preload"]')).some((t=>t.href.split("?")[0]===e))},_tpt.preloader={requests:new Map,preloaderTemplates:new Map,show:function(t,e){if(!e||!t)return;const{type:s,color:i}=e;if(s<0||"off"==s)return;const n=`preloader_${s}`;let o=this.preloaderTemplates.get(n);o||(o=this.build(s,i),this.preloaderTemplates.set(n,o)),this.requests.has(t)||this.requests.set(t,{count:0});const l=this.requests.get(t);clearTimeout(l.timer),l.count++,1===l.count&&(l.timer=setTimeout((()=>{l.preloaderClone=o.cloneNode(!0),l.anim&&l.anim.kill(),void 0!==_tpt.gsap?l.anim=_tpt.gsap.fromTo(l.preloaderClone,1,{opacity:0},{opacity:1}):l.preloaderClone.classList.add("sr7-fade-in"),t.appendChild(l.preloaderClone)}),150))},hide:function(t){if(!this.requests.has(t))return;const e=this.requests.get(t);e.count--,e.count<0&&(e.count=0),e.anim&&e.anim.kill(),0===e.count&&(clearTimeout(e.timer),e.preloaderClone&&(e.preloaderClone.classList.remove("sr7-fade-in"),e.anim=_tpt.gsap.to(e.preloaderClone,.3,{opacity:0,onComplete:function(){e.preloaderClone.remove()}})))},state:function(t){if(!this.requests.has(t))return!1;return this.requests.get(t).count>0},build:(t,e="#ffffff",s="")=>{if(t<0||"off"===t)return null;const i=parseInt(t);if(t="prlt"+i,isNaN(i))return null;if(_tpt.loadCSS(SR7.E.plugin_url+"public/css/preloaders/t"+i+".css","preloader_"+t),isNaN(i)||i<6){const n=`background-color:${e}`,o=1===i||2==i?n:"",l=3===i||4==i?n:"",r=_tpt.collector();["dot1","dot2","bounce1","bounce2","bounce3"].forEach((t=>r.add({tag:"div",class:t,datas:{style:l}})));const d=_tpt.addContainer({tag:"sr7-prl",class:`${t} ${s}`,datas:{style:o}});return r.append(d),d}{let n={};if(7===i){let t;e.startsWith("#")?(t=e.replace("#",""),t=`rgba(${parseInt(t.substring(0,2),16)}, ${parseInt(t.substring(2,4),16)}, ${parseInt(t.substring(4,6),16)}, `):e.startsWith("rgb")&&(t=e.slice(e.indexOf("(")+1,e.lastIndexOf(")")).split(",").map((t=>t.trim())),t=`rgba(${t[0]}, ${t[1]}, ${t[2]}, `),t&&(n.style=`border-top-color: ${t}0.65); border-bottom-color: ${t}0.15); border-left-color: ${t}0.65); border-right-color: ${t}0.15)`)}else 12===i&&(n.style=`background:${e}`);const o=[10,0,4,2,5,9,0,4,4,2][i-6],l=_tpt.collector(),r=l.add({tag:"div",class:"sr7-prl-inner",datas:n});Array.from({length:o}).forEach((()=>r.appendChild(l.add({tag:"span",datas:{style:`background:${e}`}}))));const d=_tpt.addContainer({tag:"sr7-prl",class:`${t} ${s}`});return l.append(d),d}}},SR7.preLoader={show:(t,e)=>{"off"!==(SR7.M[t]?.settings?.pLoader?.type??"off")&&_tpt.preloader.show(e||SR7.M[t].c.module,SR7.M[t]?.settings?.pLoader??{color:"#fff",type:10})},hide:(t,e)=>{"off"!==(SR7.M[t]?.settings?.pLoader?.type??"off")&&_tpt.preloader.hide(e||SR7.M[t].c.module)},state:(t,e)=>_tpt.preloader.state(e||SR7.M[t].c.module)},_tpt.prepareModuleHeight=function(t){window.SR7.M??={},window.SR7.M[t.id]??={},"ignore"==t.googleFont&&(SR7.E.ignoreGoogleFont=!0);let e=window.SR7.M[t.id];if(null==_tpt.scrollBarW&&_tpt.mesureScrollBar(),e.c??={},e.states??={},e.settings??={},e.settings.size??={},t.fixed&&(e.settings.fixed=!0),e.c.module=document.querySelector("sr7-module#"+t.id),e.c.adjuster=e.c.module.getElementsByTagName("sr7-adjuster")[0],e.c.content=e.c.module.getElementsByTagName("sr7-content")[0],"carousel"==t.type&&(e.c.carousel=e.c.content.getElementsByTagName("sr7-carousel")[0]),null==e.c.module||null==e.c.module)return;t.plType&&t.plColor&&(e.settings.pLoader={type:t.plType,color:t.plColor}),void 0===t.plType||"off"===t.plType||SR7.preLoader.state(t.id)&&SR7.preLoader.state(t.id,e.c.module)||SR7.preLoader.show(t.id,e.c.module),_tpt.winW||_tpt.getWinDim("prepare"),_tpt.getWinDim();let s=""+e.c.module.dataset?.modal;"modal"==s||"true"==s||"undefined"!==s&&"false"!==s||(e.settings.size.fullWidth=t.size.fullWidth,e.LEV??=_tpt.getResponsiveLevel(window.SR7.G.breakPoints,t.id),t.vpt=_tpt.fillArray(t.vpt,5),e.settings.vPort=t.vpt[e.LEV],void 0!==t.el&&"720"==t.el[4]&&t.gh[4]!==t.el[4]&&"960"==t.el[3]&&t.gh[3]!==t.el[3]&&"768"==t.el[2]&&t.gh[2]!==t.el[2]&&delete t.el,e.settings.size.height=null==t.el||null==t.el[e.LEV]||0==t.el[e.LEV]||"auto"==t.el[e.LEV]?_tpt.fillArray(t.gh,5,-1):_tpt.fillArray(t.el,5,-1),e.settings.size.width=_tpt.fillArray(t.gw,5,-1),e.settings.size.minHeight=_tpt.fillArray(t.mh??[0],5,-1),e.cacheSize={fullWidth:e.settings.size?.fullWidth,fullHeight:e.settings.size?.fullHeight},void 0!==t.off&&(t.off?.t&&(e.settings.size.m??={})&&(e.settings.size.m.t=t.off.t),t.off?.b&&(e.settings.size.m??={})&&(e.settings.size.m.b=t.off.b),t.off?.l&&(e.settings.size.p??={})&&(e.settings.size.p.l=t.off.l),t.off?.r&&(e.settings.size.p??={})&&(e.settings.size.p.r=t.off.r),e.offsetPrepared=!0),_tpt.updatePMHeight(t.id,t,!0))},_tpt.updatePMHeight=(t,e,s)=>{let i=SR7.M[t];var n=i.settings.size.fullWidth?_tpt.winW:i.c.module.parentNode.offsetWidth;n=0===n||isNaN(n)?_tpt.winW:n;let o=i.settings.size.width[i.LEV]||i.settings.size.width[i.LEV++]||i.settings.size.width[i.LEV--]||n,l=i.settings.size.height[i.LEV]||i.settings.size.height[i.LEV++]||i.settings.size.height[i.LEV--]||0,r=i.settings.size.minHeight[i.LEV]||i.settings.size.minHeight[i.LEV++]||i.settings.size.minHeight[i.LEV--]||0;if(l="auto"==l?0:l,l=parseInt(l),"carousel"!==e.type&&(n-=parseInt(e.onw??0)||0),i.MP=!i.settings.size.fullWidth&&n<o||_tpt.winW<o?Math.min(1,n/o):1,e.size.fullScreen||e.size.fullHeight){let t=parseInt(e.fho)||0,s=(""+e.fho).indexOf("%")>-1;e.newh=_tpt.winH-(s?_tpt.winH*t/100:t)}else e.newh=i.MP*Math.max(l,r);if(e.newh+=(parseInt(e.onh??0)||0)+(parseInt(e.carousel?.pt)||0)+(parseInt(e.carousel?.pb)||0),void 0!==e.slideduration&&(e.newh=Math.max(e.newh,parseInt(e.slideduration)/3)),e.shdw&&_tpt.buildShadow(e.id,e),i.c.adjuster.style.height=e.newh+"px",i.c.module.style.height=e.newh+"px",i.c.content.style.height=e.newh+"px",i.states.heightPrepared=!0,i.dims??={},i.dims.moduleRect=i.c.module.getBoundingClientRect(),i.c.content.style.left="-"+i.dims.moduleRect.left+"px",!i.settings.size.fullWidth)return s&&requestAnimationFrame((()=>{n!==i.c.module.parentNode.offsetWidth&&_tpt.updatePMHeight(e.id,e)})),void _tpt.bgStyle(e.id,e,window.innerWidth==_tpt.winW,!0);_tpt.bgStyle(e.id,e,window.innerWidth==_tpt.winW,!0),requestAnimationFrame((function(){s&&requestAnimationFrame((()=>{n!==i.c.module.parentNode.offsetWidth&&_tpt.updatePMHeight(e.id,e)}))})),i.earlyResizerFunction||(i.earlyResizerFunction=function(){requestAnimationFrame((function(){_tpt.getWinDim(),_tpt.moduleDefaults(e.id,e),_tpt.updateSlideBg(t,!0)}))},window.addEventListener("resize",i.earlyResizerFunction))},_tpt.buildShadow=function(t,e){let s=SR7.M[t];null==s.c.shadow&&(s.c.shadow=document.createElement("sr7-module-shadow"),s.c.shadow.classList.add("sr7-shdw-"+e.shdw),s.c.content.appendChild(s.c.shadow))},_tpt.bgStyle=async(t,e,s,i,n)=>{const o=SR7.M[t];if((e=e??o.settings).fixed&&!o.c.module.classList.contains("sr7-top-fixed")&&(o.c.module.classList.add("sr7-top-fixed"),o.c.module.style.position="fixed",o.c.module.style.width="100%",o.c.module.style.top="0px",o.c.module.style.left="0px",o.c.module.style.pointerEvents="none",o.c.module.style.zIndex=5e3,o.c.content.style.pointerEvents="none"),null==o.c.bgcanvas){let t=document.createElement("sr7-module-bg"),l=!1;if("string"==typeof e?.bg?.color&&e?.bg?.color.includes("{"))if(_tpt.gradient&&_tpt.gsap)e.bg.color=_tpt.gradient.convert(e.bg.color);else try{let t=JSON.parse(e.bg.color);(t?.orig||t?.string)&&(e.bg.color=JSON.parse(e.bg.color))}catch(t){return}let r="string"==typeof e?.bg?.color?e?.bg?.color||"transparent":e?.bg?.color?.string??e?.bg?.color?.orig??e?.bg?.color?.color??"transparent";if(t.style["background"+(String(r).includes("grad")?"":"Color")]=r,("transparent"!==r||n)&&(l=!0),o.offsetPrepared&&(t.style.visibility="hidden"),e?.bg?.image?.src&&(t.style.backgroundImage=`url(${e?.bg?.image.src})`,t.style.backgroundSize=""==(e.bg.image?.size??"")?"cover":e.bg.image.size,t.style.backgroundPosition=e.bg.image.position,t.style.backgroundRepeat=""==e.bg.image.repeat||null==e.bg.image.repeat?"no-repeat":e.bg.image.repeat,l=!0),!l)return;o.c.bgcanvas=t,e.size.fullWidth?t.style.width=_tpt.winW-(s&&_tpt.winH<document.body.offsetHeight?_tpt.scrollBarW:0)+"px":i&&(t.style.width=o.c.module.offsetWidth+"px"),e.sbt?.use?o.c.content.appendChild(o.c.bgcanvas):o.c.module.appendChild(o.c.bgcanvas)}o.c.bgcanvas.style.height=void 0!==e.newh?e.newh+"px":("carousel"==e.type?o.dims.module.h:o.dims.content.h)+"px",o.c.bgcanvas.style.left=!s&&e.sbt?.use||o.c.bgcanvas.closest("SR7-CONTENT")?"0px":"-"+(o?.dims?.moduleRect?.left??0)+"px"},_tpt.updateSlideBg=function(t,e){const s=SR7.M[t];let i=s.settings;s?.c?.bgcanvas&&(i.size.fullWidth?s.c.bgcanvas.style.width=_tpt.winW-(e&&_tpt.winH<document.body.offsetHeight?_tpt.scrollBarW:0)+"px":preparing&&(s.c.bgcanvas.style.width=s.c.module.offsetWidth+"px"))},_tpt.moduleDefaults=(t,e)=>{let s=SR7.M[t];null!=s&&null!=s.c&&null!=s.c.module&&(s.dims??={},s.dims.moduleRect=s.c.module.getBoundingClientRect(),s.c.content.style.left="-"+s.dims.moduleRect.left+"px",s.c.content.style.width=_tpt.winW-_tpt.scrollBarW+"px","carousel"==e.type&&(s.c.module.style.overflow="visible"),_tpt.bgStyle(t,e,window.innerWidth==_tpt.winW))},_tpt.getOffset=t=>{var e=t.getBoundingClientRect(),s=window.pageXOffset||document.documentElement.scrollLeft,i=window.pageYOffset||document.documentElement.scrollTop;return{top:e.top+i,left:e.left+s}},_tpt.fillArray=function(t,e){let s,i;t=Array.isArray(t)?t:[t];let n=Array(e),o=t.length;for(i=0;i<t.length;i++)n[i+(e-o)]=t[i],null==s&&"#"!==t[i]&&(s=t[i]);for(let t=0;t<e;t++)void 0!==n[t]&&"#"!=n[t]||(n[t]=s),s=n[t];return n},_tpt.closestGE=function(t,e){let s=Number.MAX_VALUE,i=-1;for(let n=0;n<t.length;n++)t[n]-1>=e&&t[n]-1-e<s&&(s=t[n]-1-e,i=n);return++i}}();</script>
+<style>
+		
+		</style>			<style id="wd-style-default_header-css" data-type="wd-style-default_header">
+				:root{
+	--wd-top-bar-h: .00001px;
+	--wd-top-bar-sm-h: .00001px;
+	--wd-top-bar-sticky-h: .00001px;
+	--wd-top-bar-brd-w: .00001px;
+
+	--wd-header-general-h: 110px;
+	--wd-header-general-sm-h: 60px;
+	--wd-header-general-sticky-h: 60px;
+	--wd-header-general-brd-w: 1px;
+
+	--wd-header-bottom-h: 30px;
+	--wd-header-bottom-sm-h: .00001px;
+	--wd-header-bottom-sticky-h: 50px;
+	--wd-header-bottom-brd-w: .00001px;
+
+	--wd-header-clone-h: .00001px;
+
+	--wd-header-brd-w: calc(var(--wd-top-bar-brd-w) + var(--wd-header-general-brd-w) + var(--wd-header-bottom-brd-w));
+	--wd-header-h: calc(var(--wd-top-bar-h) + var(--wd-header-general-h) + var(--wd-header-bottom-h) + var(--wd-header-brd-w));
+	--wd-header-sticky-h: calc(var(--wd-top-bar-sticky-h) + var(--wd-header-general-sticky-h) + var(--wd-header-bottom-sticky-h) + var(--wd-header-clone-h) + var(--wd-header-brd-w));
+	--wd-header-sm-h: calc(var(--wd-top-bar-sm-h) + var(--wd-header-general-sm-h) + var(--wd-header-bottom-sm-h) + var(--wd-header-brd-w));
+}
+
+
+.whb-sticked .whb-general-header .wd-dropdown:not(.sub-sub-menu) {
+	margin-top: 10px;
+}
+
+.whb-sticked .whb-general-header .wd-dropdown:not(.sub-sub-menu):after {
+	height: 20px;
+}
+
+
+:root:has(.whb-general-header.whb-border-boxed) {
+	--wd-header-general-brd-w: .00001px;
+}
+
+@media (max-width: 1024px) {
+:root:has(.whb-general-header.whb-hidden-mobile) {
+	--wd-header-general-brd-w: .00001px;
+}
+}
+
+
+.whb-header-bottom .wd-dropdown {
+	margin-top: -5px;
+}
+
+.whb-header-bottom .wd-dropdown:after {
+	height: 5px;
+}
+
+.whb-sticked .whb-header-bottom .wd-dropdown:not(.sub-sub-menu) {
+	margin-top: 5px;
+}
+
+.whb-sticked .whb-header-bottom .wd-dropdown:not(.sub-sub-menu):after {
+	height: 15px;
+}
+
+
+		
+.whb-top-bar {
+	background-color: rgba(130, 183, 53, 1);
+}
+
+.whb-auz6aow7pzco2da865zn form.searchform {
+	--wd-form-height: 42px;
+}
+.whb-p6jjucsiroei2h25t0yy a:is(.btn-style-default, .btn-style-3d) {
+	background-color: rgba(239, 132, 35, 1);
+}
+.whb-p6jjucsiroei2h25t0yy a:is(.btn-style-bordered, .btn-style-link) {
+	border-color: rgba(239, 132, 35, 1);
+}
+.whb-p6jjucsiroei2h25t0yy a:is(.btn-style-bordered, .btn-style-default, .btn-style-3d):hover {
+	background-color: rgba(14, 14, 14, 1);
+}
+.whb-p6jjucsiroei2h25t0yy a:is(.btn-style-bordered, .btn-style-link):hover {
+	border-color: rgba(14, 14, 14, 1);
+}
+.whb-aolm4uuapquuu0gpwxsr a:is(.btn-style-default, .btn-style-3d) {
+	background-color: rgba(239, 132, 35, 1);
+}
+.whb-aolm4uuapquuu0gpwxsr a:is(.btn-style-bordered, .btn-style-link) {
+	border-color: rgba(239, 132, 35, 1);
+}
+.whb-aolm4uuapquuu0gpwxsr a:is(.btn-style-bordered, .btn-style-default, .btn-style-3d):hover {
+	background-color: rgba(4, 4, 4, 1);
+}
+.whb-aolm4uuapquuu0gpwxsr a:is(.btn-style-bordered, .btn-style-link):hover {
+	border-color: rgba(4, 4, 4, 1);
+}
+.whb-general-header {
+	border-color: rgba(129, 129, 129, 0.2);border-bottom-width: 1px;border-bottom-style: solid;
+}
+			</style>
+			</head>
+
+<body class="error404 wp-custom-logo wp-theme-woodmart theme-woodmart woocommerce-no-js eio-default gutenkit gutenkit-frontend wrapper-full-width  categories-accordion-on woodmart-ajax-shop-on sticky-toolbar-on elementor-default elementor-kit-7">
+			<script type="text/javascript" id="wd-flicker-fix">// Flicker fix.</script>	
+	
+	<div class="wd-page-wrapper website-wrapper">
+									<header class="whb-header whb-default_header whb-sticky-shadow whb-scroll-stick whb-sticky-real">
+					<div class="whb-main-header">
+	
+<div class="whb-row whb-top-bar whb-not-sticky-row whb-with-bg whb-without-border whb-color-dark whb-hidden-desktop whb-hidden-mobile whb-flex-flex-middle">
+	<div class="container">
+		<div class="whb-flex-row whb-top-bar-inner">
+			<div class="whb-column whb-col-left whb-column5 whb-visible-lg">
+	
+<div class="wd-header-text reset-last-child whb-6l5y1eay522jehk73pi2"><strong style="color: #ffffff;">ADD ANYTHING HERE OR JUST REMOVE IT…</strong></div>
+</div>
+<div class="whb-column whb-col-center whb-column6 whb-visible-lg whb-empty-column">
+	</div>
+<div class="whb-column whb-col-right whb-column7 whb-visible-lg">
+				<div
+						class=" wd-social-icons wd-style-default wd-size-small social-share wd-shape-circle  whb-61qbocnh2ezx7e7al7jd color-scheme-light text-center">
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+			</div>
+
+		</div>
+<div class="whb-column whb-col-mobile whb-column_mobile1 whb-hidden-lg">
+				<div
+						class=" wd-social-icons wd-style-default wd-size-small social-share wd-shape-circle  whb-nugd58vqvv5sdr3bc5dd color-scheme-light text-center">
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+			</div>
+
+		</div>
+		</div>
+	</div>
+</div>
+
+<div class="whb-row whb-general-header whb-sticky-row whb-without-bg whb-border-fullwidth whb-color-dark whb-flex-flex-middle">
+	<div class="container">
+		<div class="whb-flex-row whb-general-header-inner">
+			<div class="whb-column whb-col-left whb-column8 whb-visible-lg">
+	<div class="site-logo whb-250rtwdwz5p8e5b7tpw0">
+	<a href="https://panatech.pk/" class="wd-logo wd-main-logo" rel="home" aria-label="Site logo">
+		<img fetchpriority="high" width="1600" height="860" src="https://panatech.pk/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-16-at-21.30.02_4e2ce656.jpg" class="attachment-full size-full" alt="" style="max-width:250px;" decoding="async" srcset="https://panatech.pk/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-16-at-21.30.02_4e2ce656.jpg 1600w, https://panatech.pk/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-16-at-21.30.02_4e2ce656-300x161.jpg 300w, https://panatech.pk/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-16-at-21.30.02_4e2ce656-1024x550.jpg 1024w, https://panatech.pk/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-16-at-21.30.02_4e2ce656-768x413.jpg 768w, https://panatech.pk/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-16-at-21.30.02_4e2ce656-1536x826.jpg 1536w, https://panatech.pk/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-16-at-21.30.02_4e2ce656-600x323.jpg 600w, https://panatech.pk/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-16-at-21.30.02_4e2ce656-150x81.jpg 150w" sizes="(max-width: 1600px) 100vw, 1600px" />	</a>
+	</div>
+</div>
+<div class="whb-column whb-col-center whb-column9 whb-visible-lg">
+	<div class="wd-search-form  wd-header-search-form wd-display-form whb-auz6aow7pzco2da865zn">
+
+<form role="search" method="get" class="searchform  wd-with-cat wd-style-default wd-cat-style-bordered woodmart-ajax-search" action="https://panatech.pk/"  data-thumbnail="1" data-price="1" data-post_type="product" data-count="20" data-sku="0" data-symbols_count="3" data-include_cat_search="no" autocomplete="off">
+	<input type="text" class="s" placeholder="Search for products" value="" name="s" aria-label="Search" title="Search for products" required/>
+	<input type="hidden" name="post_type" value="product">
+
+	<span class="wd-clear-search wd-hide"></span>
+
+						<div class="wd-search-cat wd-event-click wd-scroll">
+				<input type="hidden" name="product_cat" value="0">
+				<a href="#" rel="nofollow" data-val="0">
+					<span>
+						Select category					</span>
+				</a>
+				<div class="wd-dropdown wd-dropdown-search-cat wd-dropdown-menu wd-scroll-content wd-design-default">
+					<ul class="wd-sub-menu">
+						<li style="display:none;"><a href="#" data-val="0">Select category</a></li>
+							<li class="cat-item cat-item-28"><a class="pf-value" href="https://panatech.pk/product-category/accessories/" data-val="accessories" data-title="Accessories" >Accessories</a>
+<ul class='children'>
+	<li class="cat-item cat-item-49"><a class="pf-value" href="https://panatech.pk/product-category/accessories/converters/" data-val="converters" data-title="Converters" >Converters</a>
+</li>
+	<li class="cat-item cat-item-570"><a class="pf-value" href="https://panatech.pk/product-category/accessories/hdmi-cables/" data-val="hdmi-cables" data-title="HDMI Cables" >HDMI Cables</a>
+</li>
+	<li class="cat-item cat-item-47"><a class="pf-value" href="https://panatech.pk/product-category/accessories/accessories-accessories/" data-val="accessories-accessories" data-title="Others" >Others</a>
+</li>
+	<li class="cat-item cat-item-724"><a class="pf-value" href="https://panatech.pk/product-category/accessories/printer-cables/" data-val="printer-cables" data-title="Printer Cables" >Printer Cables</a>
+</li>
+	<li class="cat-item cat-item-48"><a class="pf-value" href="https://panatech.pk/product-category/accessories/splitters-and-switches/" data-val="splitters-and-switches" data-title="Splitters and Switches" >Splitters and Switches</a>
+</li>
+	<li class="cat-item cat-item-715"><a class="pf-value" href="https://panatech.pk/product-category/accessories/usb-cable/" data-val="usb-cable" data-title="USB Cable" >USB Cable</a>
+</li>
+	<li class="cat-item cat-item-707"><a class="pf-value" href="https://panatech.pk/product-category/accessories/vga-cable/" data-val="vga-cable" data-title="VGA Cable" >VGA Cable</a>
+</li>
+	<li class="cat-item cat-item-727"><a class="pf-value" href="https://panatech.pk/product-category/accessories/keybord-mouse/" data-val="keybord-mouse" data-title="Wireless Mouse" >Wireless Mouse</a>
+</li>
+</ul>
+</li>
+	<li class="cat-item cat-item-63"><a class="pf-value" href="https://panatech.pk/product-category/dahua/" data-val="dahua" data-title="Dahua" >Dahua</a>
+<ul class='children'>
+	<li class="cat-item cat-item-64"><a class="pf-value" href="https://panatech.pk/product-category/dahua/hdcvi-products/" data-val="hdcvi-products" data-title="DH-HDCVI Products" >DH-HDCVI Products</a>
+	<ul class='children'>
+	<li class="cat-item cat-item-66"><a class="pf-value" href="https://panatech.pk/product-category/dahua/hdcvi-products/dvr-hdcvi-cameras/" data-val="dvr-hdcvi-cameras" data-title="DH-DVR" >DH-DVR</a>
+</li>
+	<li class="cat-item cat-item-65"><a class="pf-value" href="https://panatech.pk/product-category/dahua/hdcvi-products/hdcvi-cameras/" data-val="hdcvi-cameras" data-title="DH-HDCVI Cameras" >DH-HDCVI Cameras</a>
+</li>
+	</ul>
+</li>
+	<li class="cat-item cat-item-67"><a class="pf-value" href="https://panatech.pk/product-category/dahua/network-products-dahua/" data-val="network-products-dahua" data-title="Network Products" >Network Products</a>
+	<ul class='children'>
+	<li class="cat-item cat-item-68"><a class="pf-value" href="https://panatech.pk/product-category/dahua/network-products-dahua/ip-cameras/" data-val="ip-cameras" data-title="DH-IP Cameras" >DH-IP Cameras</a>
+</li>
+	<li class="cat-item cat-item-76"><a class="pf-value" href="https://panatech.pk/product-category/dahua/network-products-dahua/network-switches/" data-val="network-switches" data-title="DH-Network Switches" >DH-Network Switches</a>
+</li>
+	<li class="cat-item cat-item-70"><a class="pf-value" href="https://panatech.pk/product-category/dahua/network-products-dahua/nvr-network-products-dahua/" data-val="nvr-network-products-dahua" data-title="DH-NVR" >DH-NVR</a>
+</li>
+	<li class="cat-item cat-item-69"><a class="pf-value" href="https://panatech.pk/product-category/dahua/network-products-dahua/ptz-cameras-network-products-dahua/" data-val="ptz-cameras-network-products-dahua" data-title="DH-PTZ Cameras" >DH-PTZ Cameras</a>
+</li>
+	</ul>
+</li>
+</ul>
+</li>
+	<li class="cat-item cat-item-16"><a class="pf-value" href="https://panatech.pk/product-category/cameras/" data-val="cameras" data-title="Hikvision" >Hikvision</a>
+<ul class='children'>
+	<li class="cat-item cat-item-62"><a class="pf-value" href="https://panatech.pk/product-category/cameras/accessories-cameras/" data-val="accessories-cameras" data-title="HIK-Accessories" >HIK-Accessories</a>
+</li>
+	<li class="cat-item cat-item-78"><a class="pf-value" href="https://panatech.pk/product-category/cameras/attendance-access-control-products/" data-val="attendance-access-control-products" data-title="HIK-Attendance &amp; Access Control Products" >HIK-Attendance &amp; Access Control Products</a>
+</li>
+	<li class="cat-item cat-item-56"><a class="pf-value" href="https://panatech.pk/product-category/cameras/hikvision-cameras/" data-val="hikvision-cameras" data-title="HIK-Network Products" >HIK-Network Products</a>
+	<ul class='children'>
+	<li class="cat-item cat-item-57"><a class="pf-value" href="https://panatech.pk/product-category/cameras/hikvision-cameras/ip-value-series-cameras/" data-val="ip-value-series-cameras" data-title="HIK IP Cameras" >HIK IP Cameras</a>
+</li>
+	<li class="cat-item cat-item-77"><a class="pf-value" href="https://panatech.pk/product-category/cameras/hikvision-cameras/network-switches-hikvision-cameras/" data-val="network-switches-hikvision-cameras" data-title="HIK-Network Switches" >HIK-Network Switches</a>
+</li>
+	<li class="cat-item cat-item-58"><a class="pf-value" href="https://panatech.pk/product-category/cameras/hikvision-cameras/nvr/" data-val="nvr" data-title="HIK-NVR" >HIK-NVR</a>
+</li>
+	<li class="cat-item cat-item-59"><a class="pf-value" href="https://panatech.pk/product-category/cameras/hikvision-cameras/ptz-cameras/" data-val="ptz-cameras" data-title="HIK-PTZ Cameras" >HIK-PTZ Cameras</a>
+</li>
+	<li class="cat-item cat-item-60"><a class="pf-value" href="https://panatech.pk/product-category/cameras/hikvision-cameras/thermal-cameras/" data-val="thermal-cameras" data-title="HIK-Thermal Cameras" >HIK-Thermal Cameras</a>
+</li>
+	</ul>
+</li>
+	<li class="cat-item cat-item-80"><a class="pf-value" href="https://panatech.pk/product-category/cameras/hik-video-intercom-products/" data-val="hik-video-intercom-products" data-title="HIK-Video Intercom Products" >HIK-Video Intercom Products</a>
+</li>
+	<li class="cat-item cat-item-34"><a class="pf-value" href="https://panatech.pk/product-category/cameras/hikvision/" data-val="hikvision" data-title="Turbo HD Products" >Turbo HD Products</a>
+	<ul class='children'>
+	<li class="cat-item cat-item-55"><a class="pf-value" href="https://panatech.pk/product-category/cameras/hikvision/dvr/" data-val="dvr" data-title="HIK-DVR" >HIK-DVR</a>
+</li>
+	<li class="cat-item cat-item-43"><a class="pf-value" href="https://panatech.pk/product-category/cameras/hikvision/turbo-hd-cameras/" data-val="turbo-hd-cameras" data-title="HIK-Turbo HD Cameras" >HIK-Turbo HD Cameras</a>
+</li>
+	</ul>
+</li>
+</ul>
+</li>
+	<li class="cat-item cat-item-367"><a class="pf-value" href="https://panatech.pk/product-category/hot-sale/" data-val="hot-sale" data-title="Hot Sale" >Hot Sale</a>
+</li>
+	<li class="cat-item cat-item-21"><a class="pf-value" href="https://panatech.pk/product-category/network-products/" data-val="network-products" data-title="Network Products" >Network Products</a>
+<ul class='children'>
+	<li class="cat-item cat-item-109"><a class="pf-value" href="https://panatech.pk/product-category/network-products/accessories-network-products/" data-val="accessories-network-products" data-title="Accessories" >Accessories</a>
+</li>
+	<li class="cat-item cat-item-87"><a class="pf-value" href="https://panatech.pk/product-category/network-products/tp-link/" data-val="tp-link" data-title="TP-LINK" >TP-LINK</a>
+	<ul class='children'>
+	<li class="cat-item cat-item-88"><a class="pf-value" href="https://panatech.pk/product-category/network-products/tp-link/tp-wifi-routers/" data-val="tp-wifi-routers" data-title="TP-Wifi Routers" >TP-Wifi Routers</a>
+</li>
+	</ul>
+</li>
+</ul>
+</li>
+	<li class="cat-item cat-item-26"><a class="pf-value" href="https://panatech.pk/product-category/projector-screens/" data-val="projector-screens" data-title="Projectors" >Projectors</a>
+</li>
+	<li class="cat-item cat-item-23"><a class="pf-value" href="https://panatech.pk/product-category/barcode-scanner-printer/" data-val="barcode-scanner-printer" data-title="Scanner &amp; Printer" >Scanner &amp; Printer</a>
+</li>
+	<li class="cat-item cat-item-81"><a class="pf-value" href="https://panatech.pk/product-category/uniview/" data-val="uniview" data-title="Uniview" >Uniview</a>
+<ul class='children'>
+	<li class="cat-item cat-item-83"><a class="pf-value" href="https://panatech.pk/product-category/uniview/uni-ip-cameras/" data-val="uni-ip-cameras" data-title="UNI- IP Cameras" >UNI- IP Cameras</a>
+</li>
+	<li class="cat-item cat-item-82"><a class="pf-value" href="https://panatech.pk/product-category/uniview/analog-camera/" data-val="analog-camera" data-title="UNI-Analog Cameras" >UNI-Analog Cameras</a>
+</li>
+</ul>
+</li>
+	<li class="cat-item cat-item-71"><a class="pf-value" href="https://panatech.pk/product-category/wifi-camera/" data-val="wifi-camera" data-title="Wifi Cameras" >Wifi Cameras</a>
+<ul class='children'>
+	<li class="cat-item cat-item-91"><a class="pf-value" href="https://panatech.pk/product-category/wifi-camera/ezviz/" data-val="ezviz" data-title="EZVIZ" >EZVIZ</a>
+	<ul class='children'>
+	<li class="cat-item cat-item-75"><a class="pf-value" href="https://panatech.pk/product-category/wifi-camera/ezviz/battery-powered-wifi-cameras/" data-val="battery-powered-wifi-cameras" data-title="Battery Powered WiFi Cameras" >Battery Powered WiFi Cameras</a>
+</li>
+	<li class="cat-item cat-item-74"><a class="pf-value" href="https://panatech.pk/product-category/wifi-camera/ezviz/home-sensors/" data-val="home-sensors" data-title="Home Sensors" >Home Sensors</a>
+</li>
+	<li class="cat-item cat-item-72"><a class="pf-value" href="https://panatech.pk/product-category/wifi-camera/ezviz/indoor-wi-fi-cameras/" data-val="indoor-wi-fi-cameras" data-title="Indoor Wi-Fi Cameras" >Indoor Wi-Fi Cameras</a>
+</li>
+	<li class="cat-item cat-item-73"><a class="pf-value" href="https://panatech.pk/product-category/wifi-camera/ezviz/outdoor-wifi-cameras/" data-val="outdoor-wifi-cameras" data-title="Outdoor WiFi Cameras" >Outdoor WiFi Cameras</a>
+</li>
+	</ul>
+</li>
+</ul>
+</li>
+					</ul>
+				</div>
+			</div>
+				
+	<button type="submit" class="searchsubmit">
+		<span>
+			Search		</span>
+			</button>
+</form>
+
+	<div class="wd-search-results-wrapper">
+		<div class="wd-search-results wd-dropdown-results wd-dropdown wd-scroll">
+			<div class="wd-scroll-content">
+				
+				
+							</div>
+		</div>
+	</div>
+
+</div>
+</div>
+<div class="whb-column whb-col-right whb-column10 whb-visible-lg">
+	<div id="wd-69a65cc0d78ce" class=" whb-p6jjucsiroei2h25t0yy wd-button-wrapper text-center"><a  style="--btn-color:#fff;--btn-color-hover:#fff;" class="btn btn-style-default btn-shape-round btn-size-small">Our Few Clients</a></div><div id="wd-69a65cc0d790d" class=" whb-aolm4uuapquuu0gpwxsr wd-button-wrapper text-center"><a href="https://panatech.pk/contact-us/" title="" target="_blank" style="--btn-color:#fff;--btn-color-hover:#fff;" class="btn btn-style-default btn-shape-round btn-size-small">Contact Us</a></div><div class="wd-header-my-account wd-tools-element wd-event-hover wd-design-1 wd-account-style-text whb-2b8mjqhbtvxz16jtxdrd">
+			<a href="https://panatech.pk/my-account/" title="My account">
+			
+				<span class="wd-tools-icon">
+									</span>
+				<span class="wd-tools-text">
+				Login / Register			</span>
+
+					</a>
+
+		
+					<div class="wd-dropdown wd-dropdown-register">
+						<div class="login-dropdown-inner woocommerce">
+							<span class="wd-heading"><span class="title">Sign in</span><a class="create-account-link" href="https://panatech.pk/my-account/?action=register">Create an Account</a></span>
+										<form id="customer_login" method="post" class="login woocommerce-form woocommerce-form-login
+						" action="https://panatech.pk/my-account/" 			>
+
+				
+				
+				<p class="woocommerce-FormRow woocommerce-FormRow--wide form-row form-row-wide form-row-username">
+					<label for="username">Username or email address&nbsp;<span class="required" aria-hidden="true">*</span><span class="screen-reader-text">Required</span></label>
+					<input type="text" class="woocommerce-Input woocommerce-Input--text input-text" name="username" id="username" autocomplete="username" value="" />				</p>
+				<p class="woocommerce-FormRow woocommerce-FormRow--wide form-row form-row-wide form-row-password">
+					<label for="password">Password&nbsp;<span class="required" aria-hidden="true">*</span><span class="screen-reader-text">Required</span></label>
+					<input class="woocommerce-Input woocommerce-Input--text input-text" type="password" name="password" id="password" autocomplete="current-password" />
+				</p>
+
+				
+				<p class="form-row">
+					<input type="hidden" id="woocommerce-login-nonce" name="woocommerce-login-nonce" value="160a275efb" /><input type="hidden" name="_wp_http_referer" value="/wp-content/uploads/2023/01/logo.png" />										<button type="submit" class="button woocommerce-button woocommerce-form-login__submit" name="login" value="Log in">Log in</button>
+				</p>
+
+				<p class="login-form-footer">
+					<a href="https://panatech.pk/my-account/lost-password/" class="woocommerce-LostPassword lost_password">Lost your password?</a>
+					<label class="woocommerce-form__label woocommerce-form__label-for-checkbox woocommerce-form-login__rememberme">
+						<input class="woocommerce-form__input woocommerce-form__input-checkbox" name="rememberme" type="checkbox" value="forever" title="Remember me" aria-label="Remember me" /> <span>Remember me</span>
+					</label>
+				</p>
+
+				
+							</form>
+
+		
+						</div>
+					</div>
+					</div>
+</div>
+<div class="whb-column whb-mobile-left whb-column_mobile2 whb-hidden-lg">
+	<div class="wd-tools-element wd-header-mobile-nav wd-style-text wd-design-1 whb-wn5z894j1g5n0yp3eeuz">
+	<a href="#" rel="nofollow" aria-label="Open mobile menu">
+		
+		<span class="wd-tools-icon">
+					</span>
+
+		<span class="wd-tools-text">Menu</span>
+
+			</a>
+</div></div>
+<div class="whb-column whb-mobile-center whb-column_mobile3 whb-hidden-lg">
+	<div class="site-logo whb-g5z57bkgtznbk6v9pll5">
+	<a href="https://panatech.pk/" class="wd-logo wd-main-logo" rel="home" aria-label="Site logo">
+		<img width="1600" height="860" src="https://panatech.pk/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-16-at-21.30.02_4e2ce656.jpg" class="attachment-full size-full" alt="" style="max-width:140px;" decoding="async" srcset="https://panatech.pk/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-16-at-21.30.02_4e2ce656.jpg 1600w, https://panatech.pk/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-16-at-21.30.02_4e2ce656-300x161.jpg 300w, https://panatech.pk/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-16-at-21.30.02_4e2ce656-1024x550.jpg 1024w, https://panatech.pk/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-16-at-21.30.02_4e2ce656-768x413.jpg 768w, https://panatech.pk/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-16-at-21.30.02_4e2ce656-1536x826.jpg 1536w, https://panatech.pk/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-16-at-21.30.02_4e2ce656-600x323.jpg 600w, https://panatech.pk/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-16-at-21.30.02_4e2ce656-150x81.jpg 150w" sizes="(max-width: 1600px) 100vw, 1600px" />	</a>
+	</div>
+</div>
+<div class="whb-column whb-mobile-right whb-column_mobile4 whb-hidden-lg">
+	
+<div class="wd-header-cart wd-tools-element wd-design-5 cart-widget-opener whb-u6cx6mzhiof1qeysah9h">
+	<a href="https://panatech.pk/cart/" title="Shopping cart">
+		
+			<span class="wd-tools-icon wd-icon-alt">
+															<span class="wd-cart-number wd-tools-count">0 <span>items</span></span>
+									</span>
+			<span class="wd-tools-text">
+				
+										<span class="wd-cart-subtotal"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol">&#8360;</span>&nbsp;0.00</bdi></span></span>
+					</span>
+
+			</a>
+	</div>
+</div>
+		</div>
+	</div>
+</div>
+
+<div class="whb-row whb-header-bottom whb-sticky-row whb-without-bg whb-without-border whb-color-dark whb-hidden-mobile whb-flex-flex-middle">
+	<div class="container">
+		<div class="whb-flex-row whb-header-bottom-inner">
+			<div class="whb-column whb-col-left whb-column11 whb-visible-lg">
+	<div class="wd-header-nav wd-header-main-nav text-left wd-design-1 whb-wvxvlcxtx23w49d6pyyo" role="navigation" aria-label="Main navigation">
+	<ul id="menu-catagories" class="menu wd-nav wd-nav-main wd-style-default wd-gap-s"><li id="menu-item-820" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-has-children menu-item-820 item-level-0 menu-simple-dropdown wd-event-hover" ><a href="https://panatech.pk/product-category/cameras/" class="woodmart-nav-link"><span class="nav-link-text">Hikvision</span></a><div class="color-scheme-dark wd-design-default wd-dropdown-menu wd-dropdown"><div class="container wd-entry-content">
+<ul class="wd-sub-menu color-scheme-dark">
+	<li id="menu-item-821" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-has-children menu-item-821 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/cameras/hikvision/" class="woodmart-nav-link">Turbo HD Products</a>
+	<ul class="sub-sub-menu wd-dropdown">
+		<li id="menu-item-824" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-824 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/cameras/hikvision/turbo-hd-cameras/" class="woodmart-nav-link">HIK-Turbo HD Cameras</a></li>
+		<li id="menu-item-859" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-859 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/cameras/hikvision/dvr/" class="woodmart-nav-link">HIK-DVR</a></li>
+	</ul>
+</li>
+	<li id="menu-item-861" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-has-children menu-item-861 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/" class="woodmart-nav-link">HIK-Network Products</a>
+	<ul class="sub-sub-menu wd-dropdown">
+		<li id="menu-item-862" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-862 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/cameras/hikvision-cameras/ip-value-series-cameras/" class="woodmart-nav-link">HIK IP Cameras</a></li>
+		<li id="menu-item-863" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-863 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/cameras/hikvision-cameras/nvr/" class="woodmart-nav-link">HIK-NVR</a></li>
+		<li id="menu-item-864" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-864 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/cameras/hikvision-cameras/ptz-cameras/" class="woodmart-nav-link">HIK-PTZ Cameras</a></li>
+		<li id="menu-item-1357" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1357 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/cameras/hikvision-cameras/network-switches-hikvision-cameras/" class="woodmart-nav-link">HIK-Network Switches</a></li>
+		<li id="menu-item-865" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-865 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/cameras/hikvision-cameras/thermal-cameras/" class="woodmart-nav-link">HIK-Thermal Cameras</a></li>
+	</ul>
+</li>
+	<li id="menu-item-1354" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1354 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/cameras/attendance-access-control-products/" class="woodmart-nav-link">HIK-Attendance &amp; Access Control Products</a></li>
+	<li id="menu-item-1411" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1411 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/cameras/hik-video-intercom-products/" class="woodmart-nav-link">HIK-Video Intercom Products</a></li>
+	<li id="menu-item-1404" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1404 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/cameras/accessories-cameras/" class="woodmart-nav-link">HIK-Accessories</a></li>
+</ul>
+</div>
+</div>
+</li>
+<li id="menu-item-1355" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-has-children menu-item-1355 item-level-0 menu-simple-dropdown wd-event-hover" ><a href="https://panatech.pk/product-category/dahua/" class="woodmart-nav-link"><span class="nav-link-text">Dahua</span></a><div class="color-scheme-dark wd-design-default wd-dropdown-menu wd-dropdown"><div class="container wd-entry-content">
+<ul class="wd-sub-menu color-scheme-dark">
+	<li id="menu-item-1356" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-has-children menu-item-1356 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/dahua/hdcvi-products/" class="woodmart-nav-link">DH-HDCVI Products</a>
+	<ul class="sub-sub-menu wd-dropdown">
+		<li id="menu-item-1363" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1363 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/dahua/hdcvi-products/hdcvi-cameras/" class="woodmart-nav-link">DH-HDCVI Cameras</a></li>
+		<li id="menu-item-1406" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1406 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/dahua/hdcvi-products/dvr-hdcvi-cameras/" class="woodmart-nav-link">DH-DVR</a></li>
+	</ul>
+</li>
+	<li id="menu-item-1407" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-has-children menu-item-1407 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/dahua/network-products-dahua/" class="woodmart-nav-link">DH-Network Products</a>
+	<ul class="sub-sub-menu wd-dropdown">
+		<li id="menu-item-1408" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1408 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/dahua/network-products-dahua/ip-cameras/" class="woodmart-nav-link">DH-IP Cameras</a></li>
+		<li id="menu-item-1409" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1409 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/dahua/network-products-dahua/nvr-network-products-dahua/" class="woodmart-nav-link">DH-NVR</a></li>
+		<li id="menu-item-1410" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1410 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/dahua/network-products-dahua/ptz-cameras-network-products-dahua/" class="woodmart-nav-link">DH-PTZ Cameras</a></li>
+		<li id="menu-item-1358" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1358 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/dahua/network-products-dahua/network-switches/" class="woodmart-nav-link">DH-Network Switches</a></li>
+	</ul>
+</li>
+</ul>
+</div>
+</div>
+</li>
+<li id="menu-item-1413" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-has-children menu-item-1413 item-level-0 menu-simple-dropdown wd-event-hover" ><a href="https://panatech.pk/product-category/uniview/" class="woodmart-nav-link"><span class="nav-link-text">Uniview</span></a><div class="color-scheme-dark wd-design-default wd-dropdown-menu wd-dropdown"><div class="container wd-entry-content">
+<ul class="wd-sub-menu color-scheme-dark">
+	<li id="menu-item-1415" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1415 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/uniview/analog-camera/" class="woodmart-nav-link">UNI-Analog Cameras</a></li>
+	<li id="menu-item-1416" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1416 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/uniview/uni-digital-video-recorder/" class="woodmart-nav-link">UNI-Digital Video Recorder</a></li>
+	<li id="menu-item-1414" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1414 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/uniview/uni-ip-cameras/" class="woodmart-nav-link">UNI- IP Cameras</a></li>
+	<li id="menu-item-1418" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1418 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/uniview/uni-network-video-recorder/" class="woodmart-nav-link">UNI-Network Video Recorder</a></li>
+	<li id="menu-item-1417" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1417 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/uniview/uni-network-switches/" class="woodmart-nav-link">UNI-Network Switches</a></li>
+</ul>
+</div>
+</div>
+</li>
+<li id="menu-item-1278" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-has-children menu-item-1278 item-level-0 menu-simple-dropdown wd-event-hover" ><a href="https://panatech.pk/product-category/wifi-camera/" class="woodmart-nav-link"><span class="nav-link-text">Wifi Cameras</span></a><div class="color-scheme-dark wd-design-default wd-dropdown-menu wd-dropdown"><div class="container wd-entry-content">
+<ul class="wd-sub-menu color-scheme-dark">
+	<li id="menu-item-1442" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-has-children menu-item-1442 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/wifi-camera/ezviz/" class="woodmart-nav-link">EZVIZ</a>
+	<ul class="sub-sub-menu wd-dropdown">
+		<li id="menu-item-1362" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1362 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/wifi-camera/ezviz/indoor-wi-fi-cameras/" class="woodmart-nav-link">Indoor Wi-Fi Cameras</a></li>
+		<li id="menu-item-1361" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1361 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/wifi-camera/ezviz/outdoor-wifi-cameras/" class="woodmart-nav-link">Outdoor WiFi Cameras</a></li>
+		<li id="menu-item-1359" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1359 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/wifi-camera/ezviz/battery-powered-wifi-cameras/" class="woodmart-nav-link">Battery Powered WiFi Cameras</a></li>
+		<li id="menu-item-1360" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1360 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/wifi-camera/ezviz/home-sensors/" class="woodmart-nav-link">Home Sensors</a></li>
+	</ul>
+</li>
+	<li id="menu-item-1543" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1543 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/wifi-camera/imou/" class="woodmart-nav-link">IMOU</a></li>
+</ul>
+</div>
+</div>
+</li>
+<li id="menu-item-826" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-has-children menu-item-826 item-level-0 menu-simple-dropdown wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/" class="woodmart-nav-link"><span class="nav-link-text">Network Products</span></a><div class="color-scheme-dark wd-design-default wd-dropdown-menu wd-dropdown"><div class="container wd-entry-content">
+<ul class="wd-sub-menu color-scheme-dark">
+	<li id="menu-item-1419" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-has-children menu-item-1419 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/tp-link/" class="woodmart-nav-link">TP-LINK</a>
+	<ul class="sub-sub-menu wd-dropdown">
+		<li id="menu-item-1421" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1421 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/tp-link/tp-wifi-routers/" class="woodmart-nav-link">TP-Wifi Routers</a></li>
+		<li id="menu-item-1420" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1420 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/tp-link/tp-adapters/" class="woodmart-nav-link">TP-Adapters</a></li>
+		<li id="menu-item-1548" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1548 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/tp-link/tp-network-switches/" class="woodmart-nav-link">TP-Network Switches</a></li>
+		<li id="menu-item-1549" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1549 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/tp-link/tp-range-extenders/" class="woodmart-nav-link">TP-Range Extenders</a></li>
+		<li id="menu-item-1546" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1546 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/tp-link/access-points-tp-link/" class="woodmart-nav-link">Access Points</a></li>
+		<li id="menu-item-1547" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1547 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/tp-link/media-converters/" class="woodmart-nav-link">Media Converters</a></li>
+	</ul>
+</li>
+	<li id="menu-item-1555" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-has-children menu-item-1555 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/tenda/" class="woodmart-nav-link">Tenda</a>
+	<ul class="sub-sub-menu wd-dropdown">
+		<li id="menu-item-1557" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1557 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/tenda/adapters/" class="woodmart-nav-link">Adapters</a></li>
+		<li id="menu-item-1558" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1558 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/tenda/network-switches-tenda/" class="woodmart-nav-link">Network Switches</a></li>
+		<li id="menu-item-1559" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1559 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/tenda/range-extenders/" class="woodmart-nav-link">Range Extenders</a></li>
+		<li id="menu-item-1556" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1556 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/tenda/access-points/" class="woodmart-nav-link">Access Points</a></li>
+		<li id="menu-item-1553" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1553 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/tenda/wifi-routers/" class="woodmart-nav-link">Wifi Routers</a></li>
+	</ul>
+</li>
+	<li id="menu-item-1550" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-has-children menu-item-1550 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/ubiquiti/" class="woodmart-nav-link">Ubiquiti</a>
+	<ul class="sub-sub-menu wd-dropdown">
+		<li id="menu-item-1552" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1552 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/ubiquiti/unifi/" class="woodmart-nav-link">UniFi</a></li>
+		<li id="menu-item-1551" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1551 item-level-2 wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/ubiquiti/uisp/" class="woodmart-nav-link">UISP</a></li>
+	</ul>
+</li>
+	<li id="menu-item-1670" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-1670 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/network-products/accessories-network-products/" class="woodmart-nav-link">Accessories</a></li>
+</ul>
+</div>
+</div>
+</li>
+<li id="menu-item-828" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-828 item-level-0 menu-simple-dropdown wd-event-hover" ><a href="https://panatech.pk/product-category/projector-screens/" class="woodmart-nav-link"><span class="nav-link-text">Projectors</span></a></li>
+<li id="menu-item-819" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-819 item-level-0 menu-simple-dropdown wd-event-hover" ><a href="https://panatech.pk/product-category/barcode-scanner-printer/" class="woodmart-nav-link"><span class="nav-link-text">Scanner &amp; Printer</span></a></li>
+<li id="menu-item-813" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-has-children menu-item-813 item-level-0 menu-simple-dropdown wd-event-hover" ><a href="https://panatech.pk/product-category/accessories/" class="woodmart-nav-link"><span class="nav-link-text">Accessories</span></a><div class="color-scheme-dark wd-design-default wd-dropdown-menu wd-dropdown"><div class="container wd-entry-content">
+<ul class="wd-sub-menu color-scheme-dark">
+	<li id="menu-item-2929" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-2929 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/accessories/hdmi-cables/" class="woodmart-nav-link">HDMI Cables</a></li>
+	<li id="menu-item-3487" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-3487 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/accessories/vga-cable/" class="woodmart-nav-link">VGA Cable</a></li>
+	<li id="menu-item-5067" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-5067 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/accessories/usb-cable/" class="woodmart-nav-link">USB Cable</a></li>
+	<li id="menu-item-5091" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-5091 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/accessories/printer-cables/" class="woodmart-nav-link">Printer Cables</a></li>
+	<li id="menu-item-814" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-814 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/accessories/converters/" class="woodmart-nav-link">Converters</a></li>
+	<li id="menu-item-816" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-816 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/accessories/splitters-and-switches/" class="woodmart-nav-link">Splitters and Switches</a></li>
+	<li id="menu-item-5127" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-5127 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/accessories/keybord-mouse/" class="woodmart-nav-link">Wireless Mouse</a></li>
+	<li id="menu-item-815" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-815 item-level-1 wd-event-hover" ><a href="https://panatech.pk/product-category/accessories/accessories-accessories/" class="woodmart-nav-link">Others</a></li>
+</ul>
+</div>
+</div>
+</li>
+</ul></div>
+</div>
+<div class="whb-column whb-col-center whb-column12 whb-visible-lg whb-empty-column">
+	</div>
+<div class="whb-column whb-col-right whb-column13 whb-visible-lg">
+	
+<div class="wd-header-cart wd-tools-element wd-design-1 cart-widget-opener whb-pt7o0187jicug89a03l2">
+	<a href="https://panatech.pk/cart/" title="Shopping cart">
+		
+			<span class="wd-tools-icon">
+											</span>
+			<span class="wd-tools-text">
+											<span class="wd-cart-number wd-tools-count">0 <span>items</span></span>
+						
+									<span class="subtotal-divider">/</span>
+										<span class="wd-cart-subtotal"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol">&#8360;</span>&nbsp;0.00</bdi></span></span>
+					</span>
+
+			</a>
+	</div>
+
+<div class="wd-header-wishlist wd-tools-element wd-style-icon wd-with-count wd-design-2 whb-qe4l4etcrzxc87rx57x7" title="My Wishlist">
+	<a href="" title="Wishlist products">
+		
+			<span class="wd-tools-icon">
+				
+									<span class="wd-tools-count">
+						0					</span>
+							</span>
+
+			<span class="wd-tools-text">
+				Wishlist			</span>
+
+			</a>
+</div>
+</div>
+<div class="whb-column whb-col-mobile whb-column_mobile5 whb-hidden-lg whb-empty-column">
+	</div>
+		</div>
+	</div>
+</div>
+</div>
+				</header>
+			
+								<div class="wd-page-content main-page-wrapper">
+		
+		
+		<main id="main-content" class="wd-content-layout content-layout-wrapper container" role="main">
+				
+<div class="wd-content-area site-content">
+
+	<header class="page-header">
+		<h3 class="title">Not Found</h3>
+	</header>
+
+	<div class="page-content">
+		<h1>This is somewhat embarrassing, isn&rsquo;t it?</h1>
+		<p>It looks like nothing was found at this location. Maybe try a search?</p>
+
+		<div class="wd-search-form ">
+
+<form role="search" method="get" class="searchform  wd-style-default" action="https://panatech.pk/"  autocomplete="off">
+	<input type="text" class="s" placeholder="Search for posts" value="" name="s" aria-label="Search" title="Search for posts" required/>
+	<input type="hidden" name="post_type" value="post">
+
+	<span class="wd-clear-search wd-hide"></span>
+
+	
+	<button type="submit" class="searchsubmit">
+		<span>
+			Search		</span>
+			</button>
+</form>
+
+
+</div>
+	</div>
+
+</div>
+
+			</main>
+		
+</div>
+								<div class="wd-prefooter">
+				<div class="container wd-entry-content">
+																				</div>
+			</div>
+						<div data-elementor-type="footer" data-elementor-id="510" class="elementor elementor-510 elementor-location-footer" data-elementor-post-type="elementor_library">
+					<section class="wd-negative-gap elementor-section elementor-top-section elementor-element elementor-element-96fd4f8 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="96fd4f8" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-a62c540" data-id="a62c540" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-603957a elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="603957a" data-element_type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-bc61cbf elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="bc61cbf" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-90e9a00" data-id="90e9a00" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-1c349da elementor-widget elementor-widget-image" data-id="1c349da" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img width="500" height="500" src="https://panatech.pk/wp-content/uploads/2025/09/panatech-trans-logo-.png" class="attachment-large size-large wp-image-551" alt="" srcset="https://panatech.pk/wp-content/uploads/2025/09/panatech-trans-logo-.png 500w, https://panatech.pk/wp-content/uploads/2025/09/panatech-trans-logo--300x300.png 300w, https://panatech.pk/wp-content/uploads/2025/09/panatech-trans-logo--150x150.png 150w" sizes="(max-width: 500px) 100vw, 500px" />															</div>
+				</div>
+				<section class="wd-negative-gap elementor-section elementor-inner-section elementor-element elementor-element-1dc6ad0 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="1dc6ad0" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-bab4cc4" data-id="bab4cc4" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-5403e1b elementor-widget elementor-widget-heading" data-id="5403e1b" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h4 class="elementor-heading-title elementor-size-default">Follow Us On
+</h4>				</div>
+				</div>
+				<div class="elementor-element elementor-element-8d46f1e elementor-shape-circle e-grid-align-left elementor-grid-0 elementor-widget elementor-widget-social-icons" data-id="8d46f1e" data-element_type="widget" data-widget_type="social-icons.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-social-icons-wrapper elementor-grid" role="list">
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-facebook elementor-animation-shrink elementor-repeater-item-99df18c" href="https://www.facebook.com/Panatech49/" target="_blank">
+						<span class="elementor-screen-only">Facebook</span>
+						<i aria-hidden="true" class="fab fa-facebook"></i>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-animation-shrink elementor-repeater-item-36e7251" href="https://www.instagram.com/panatech_international/" target="_blank">
+						<span class="elementor-screen-only">Instagram</span>
+						<i aria-hidden="true" class="fab fa-instagram"></i>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-youtube elementor-animation-shrink elementor-repeater-item-244cd66" href="https://www.youtube.com/channel/UC9JAMWov9r4W86IpnhPnWyw" target="_blank">
+						<span class="elementor-screen-only">Youtube</span>
+						<i aria-hidden="true" class="fab fa-youtube"></i>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-icon-tiktok-square elementor-animation-shrink elementor-repeater-item-fa1b0e1" href="https://www.tiktok.com/@panatech49" target="_blank">
+						<span class="elementor-screen-only">Icon-tiktok-square</span>
+						<i aria-hidden="true" class="icon icon-tiktok-square"></i>					</a>
+				</span>
+					</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-59dd9a4" data-id="59dd9a4" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<section class="wd-negative-gap elementor-section elementor-inner-section elementor-element elementor-element-928a080 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="928a080" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-a7493d3" data-id="a7493d3" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-037c63e elementor-widget elementor-widget-heading" data-id="037c63e" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h4 class="elementor-heading-title elementor-size-default">Useful Links
+</h4>				</div>
+				</div>
+				<div class="elementor-element elementor-element-7a41474 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="7a41474" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<a href="https://panatech.pk/privacy-policy/">
+
+											<span class="elementor-icon-list-text">Privacy Policy </span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="https://panatech.pk/terms-and-conditions/">
+
+											<span class="elementor-icon-list-text">Terms &amp; Conditions</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="https://panatech.pk/return-policy/">
+
+											<span class="elementor-icon-list-text">Return Policy</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="https://panatech.pk/">
+
+											<span class="elementor-icon-list-text">Delivery Information</span>
+											</a>
+									</li>
+						</ul>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-5eb029f" data-id="5eb029f" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<section class="wd-negative-gap elementor-section elementor-inner-section elementor-element elementor-element-503d300 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="503d300" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-cdb0c1d" data-id="cdb0c1d" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-39ce9d2 elementor-widget elementor-widget-heading" data-id="39ce9d2" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h4 class="elementor-heading-title elementor-size-default">Information
+</h4>				</div>
+				</div>
+				<div class="elementor-element elementor-element-0a5bc7c elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="0a5bc7c" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="icon icon-map-marker1"></i>						</span>
+										<span class="elementor-icon-list-text"> 49 The Mall Road Lahore, Punjab 54000 Pakistan</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="icon icon-phone-handset"></i>						</span>
+										<span class="elementor-icon-list-text"> +92 423 72 444 22 - 33</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fab fa-whatsapp"></i>						</span>
+										<span class="elementor-icon-list-text">+92 322 555 8 333</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="far fa-envelope"></i>						</span>
+										<span class="elementor-icon-list-text">Panatech49@gmail.com                                              info@panatech.com.pk     </span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="icon icon-clock11"></i>						</span>
+										<span class="elementor-icon-list-text">Mon - Sat 10:30 AM - 8:30 PM - Pakistan Standard Time</span>
+									</li>
+						</ul>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="wd-negative-gap elementor-section elementor-top-section elementor-element elementor-element-c675bee elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="c675bee" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-42caf56" data-id="42caf56" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-bef58ac elementor-widget elementor-widget-heading" data-id="bef58ac" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h6 class="elementor-heading-title elementor-size-default">Copyright © 2025 Panatech International all rights reserved</h6>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+			</div>
+<div class="wd-close-side wd-fill"></div>
+		<a href="#" class="scrollToTop" aria-label="Scroll to top button"></a>
+		<div class="mobile-nav wd-side-hidden wd-side-hidden-nav wd-left wd-opener-arrow"><div class="wd-heading"><div class="close-side-widget wd-action-btn wd-style-text wd-cross-icon"><a href="#" rel="nofollow">Close</a></div></div><div class="wd-search-form ">
+
+<form role="search" method="get" class="searchform  wd-style-default woodmart-ajax-search" action="https://panatech.pk/"  data-thumbnail="1" data-price="1" data-post_type="product" data-count="20" data-sku="0" data-symbols_count="3" data-include_cat_search="no" autocomplete="off">
+	<input type="text" class="s" placeholder="Search for products" value="" name="s" aria-label="Search" title="Search for products" required/>
+	<input type="hidden" name="post_type" value="product">
+
+	<span class="wd-clear-search wd-hide"></span>
+
+	
+	<button type="submit" class="searchsubmit">
+		<span>
+			Search		</span>
+			</button>
+</form>
+
+	<div class="wd-search-results-wrapper">
+		<div class="wd-search-results wd-dropdown-results wd-dropdown wd-scroll">
+			<div class="wd-scroll-content">
+				
+				
+							</div>
+		</div>
+	</div>
+
+</div>
+<ul id="menu-main-menu" class="mobile-pages-menu menu wd-nav wd-nav-mobile wd-layout-dropdown wd-active"><li id="menu-item-1506" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1506 item-level-0" ><a href="https://panatech.pk/" class="woodmart-nav-link"><span class="nav-link-text">Home</span></a></li>
+<li id="menu-item-801" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-801 item-level-0" ><a href="https://panatech.pk/about-us/" class="woodmart-nav-link"><span class="nav-link-text">About Us</span></a></li>
+<li id="menu-item-802" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-802 item-level-0" ><a href="https://panatech.pk/contact-us/" class="woodmart-nav-link"><span class="nav-link-text">Contact Us</span></a></li>
+<li class='menu-item fkcart-custom-menu-link'><div id="fkcart-mini-toggler" class="fkcart-shortcode-container fkcart-mini-open fkcart-mini-toggler">
+    <div class="fkcart-shortcode-icon-wrap">
+		<svg data-icon='cart-1' width="30" height="30" viewBox="0 0 24 24" class="fkcart-icon-checkout" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M2 2.71411C2 2.31972 2.31972 2 2.71411 2H3.34019C4.37842 2 4.97454 2.67566 5.31984 3.34917C5.55645 3.8107 5.72685 4.37375 5.86764 4.86133H20.5709C21.5186 4.86133 22.2035 5.7674 21.945 6.67914L19.809 14.2123C19.4606 15.4413 18.3384 16.2896 17.0609 16.2896H9.80665C8.51866 16.2896 7.39 15.4276 7.05095 14.185L6.13344 10.8225C6.12779 10.8073 6.12262 10.7917 6.11795 10.7758L4.64782 5.78023C4.59738 5.61449 4.55096 5.45386 4.50614 5.29878C4.36354 4.80529 4.23716 4.36794 4.04891 4.00075C3.82131 3.55681 3.61232 3.42822 3.34019 3.42822H2.71411C2.31972 3.42822 2 3.1085 2 2.71411ZM7.49529 10.3874L8.4288 13.8091C8.59832 14.4304 9.16266 14.8613 9.80665 14.8613H17.0609C17.6997 14.8613 18.2608 14.4372 18.435 13.8227L20.5709 6.28955H6.28975L7.49529 10.3874ZM12.0017 19.8577C12.0017 21.0408 11.0426 22 9.85941 22C8.67623 22 7.71708 21.0408 7.71708 19.8577C7.71708 18.6745 8.67623 17.7153 9.85941 17.7153C11.0426 17.7153 12.0017 18.6745 12.0017 19.8577ZM10.5735 19.8577C10.5735 19.4633 10.2538 19.1436 9.85941 19.1436C9.46502 19.1436 9.1453 19.4633 9.1453 19.8577C9.1453 20.2521 9.46502 20.5718 9.85941 20.5718C10.2538 20.5718 10.5735 20.2521 10.5735 19.8577ZM19.1429 19.8577C19.1429 21.0408 18.1837 22 17.0005 22C15.8173 22 14.8582 21.0408 14.8582 19.8577C14.8582 18.6745 15.8173 17.7153 17.0005 17.7153C18.1837 17.7153 19.1429 18.6745 19.1429 19.8577ZM17.7146 19.8577C17.7146 19.4633 17.3949 19.1436 17.0005 19.1436C16.6061 19.1436 16.2864 19.4633 16.2864 19.8577C16.2864 20.2521 16.6061 20.5718 17.0005 20.5718C17.3949 20.5718 17.7146 20.2521 17.7146 19.8577Z" fill="currentColor"></path>
+</svg>		            <div class="fkcart-shortcode-count fkcart-item-count" data-item-count="0">0</div>
+			    </div>
+	        <div class="fkcart-shortcode-price">
+			<span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">&#8360;</span>&nbsp;0.00</span>        </div>
+		</div>
+</li></ul>
+		</div>			<div class="cart-widget-side wd-side-hidden wd-right">
+				<div class="wd-heading">
+					<span class="title">Shopping cart</span>
+					<div class="close-side-widget wd-action-btn wd-style-text wd-cross-icon">
+						<a href="#" rel="nofollow">Close</a>
+					</div>
+				</div>
+				<div class="widget woocommerce widget_shopping_cart"><div class="widget_shopping_cart_content"></div></div>			</div>
+		<style>.br_alabel .br_tooltip{display:none;}
+                .br_alabel.berocket_alabel_id_1845 > span {
+                color: white;display: flex;position: relative;right: 0;text-align: center;background-color: transparent!important;background: transparent url(https://panatech.pk/wp-content/uploads/2025/10/1-13.png) no-repeat right top/contain;
+                }
+                .br_alabel.berocket_alabel_id_1845 > span b {
+                text-align: center;z-index: 100;display: none;
+                }
+                .br_alabel.berocket_alabel_id_1845 > span i.template-i-before {
+                display: none;height: 0;position: absolute;width: 0;
+                }
+                .br_alabel.berocket_alabel_id_1845 > span i.template-i {
+                background-color: transparent;display: none;line-height: 30px;position: absolute;z-index: 99;
+                }
+                .br_alabel.berocket_alabel_id_1845 > span i.template-i-after {
+                display: none;height: 0;position: absolute;width: 0;
+                }
+                .br_alabel.berocket_alabel_id_1845 > span i.template-span-before {
+                display: none;height: 0;position: absolute;width: 0;
+                }div.br_alabel.berocket_alabel_id_1845{top:0px;right:0px;z-index:500;}div.br_alabel.berocket_alabel_id_1845 > span{height: 80px;width: 80px;background-color:#f16543;color:#ffffff;font-size:14px;padding-left: 0px; padding-right: 0px; padding-top: 0px; padding-bottom: 0px; margin-left: -10px; margin-right: 0px; margin-top: -18px; margin-bottom: -10px; }
+                .br_alabel.berocket_alabel_id_1852 > span {
+                color: white;display: flex;position: relative;right: 0;text-align: center;
+                }
+                .br_alabel.berocket_alabel_id_1852 > span b {
+                text-align: center;z-index: 100;
+                }
+                .br_alabel.berocket_alabel_id_1852 > span i.template-i-before {
+                display: block;height: 0;position: absolute;width: 0;
+                }
+                .br_alabel.berocket_alabel_id_1852 > span i.template-i {
+                background-color: transparent;display: block;line-height: 30px;position: absolute;z-index: 99;
+                }
+                .br_alabel.berocket_alabel_id_1852 > span i.template-i-after {
+                display: block;height: 0;position: absolute;width: 0;
+                }
+                .br_alabel.berocket_alabel_id_1852 > span i.template-span-before {
+                display: block;height: 0;position: absolute;width: 0;
+                }div.br_alabel.berocket_alabel_id_1852{top:-10px;left:-10px;z-index:500;}div.br_alabel.berocket_alabel_id_1852 > span{height: 21px;width: 50px;background-color:#f50c18;color:#ffffff;border-radius:3px;font-size:15px;font-family: 'Acme';padding-left: 0px; padding-right: 0px; padding-top: 0px; padding-bottom: 0px; margin-left: -10px; margin-right: 2px; margin-top: 3px; margin-bottom: -10px; }
+                .br_alabel.berocket_alabel_id_3016 > span {
+                color: white;display: flex;position: relative;right: 0;text-align: center;
+                }
+                .br_alabel.berocket_alabel_id_3016 > span b {
+                text-align: center;z-index: 100;
+                }
+                .br_alabel.berocket_alabel_id_3016 > span i.template-i-before {
+                display: block;height: 0;position: absolute;width: 0;
+                }
+                .br_alabel.berocket_alabel_id_3016 > span i.template-i {
+                background-color: transparent;display: block;line-height: 30px;position: absolute;z-index: 99;
+                }
+                .br_alabel.berocket_alabel_id_3016 > span i.template-i-after {
+                display: block;height: 0;position: absolute;width: 0;
+                }
+                .br_alabel.berocket_alabel_id_3016 > span i.template-span-before {
+                display: block;height: 0;position: absolute;width: 0;
+                }div.br_alabel.berocket_alabel_id_3016{top:-10px;right:-10px;z-index:500;}div.br_alabel.berocket_alabel_id_3016 > span{height: 35px;width: 60px;background-color:#120603;color:#ffffff;border-radius:50%;line-height:1.2em;font-size:14px;font-family: 'Actor';padding-left: 0px; padding-right: 0px; padding-top: 0px; padding-bottom: 0px; margin-left: -10px; margin-right: 1px; margin-top: 2px; margin-bottom: -10px; }</style><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/woodmart\/*","\/*\\?(.+)","\/","\/my-account\/"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+		<div class="wd-toolbar wd-toolbar-label-show">
+					<div class="wd-toolbar-shop wd-toolbar-item wd-tools-element">
+			<a href="https://panatech.pk/shop/">
+				<span class="wd-tools-icon"></span>
+				<span class="wd-toolbar-label">
+					Shop				</span>
+			</a>
+		</div>
+				<div class="wd-header-wishlist wd-tools-element wd-design-5" title="My wishlist">
+			<a href="">
+				<span class="wd-tools-icon">
+											<span class="wd-tools-count">
+							0						</span>
+									</span>
+				<span class="wd-toolbar-label">
+					Wishlist				</span>
+			</a>
+		</div>
+				<div class="wd-header-cart wd-tools-element wd-design-5 cart-widget-opener" title="My cart">
+			<a href="https://panatech.pk/cart/">
+				<span class="wd-tools-icon">
+							<span class="wd-cart-number wd-tools-count">0 <span>items</span></span>
+						</span>
+				<span class="wd-toolbar-label">
+					Cart				</span>
+			</a>
+		</div>
+				<div class="wd-header-my-account wd-tools-element wd-style-icon ">
+			<a href="https://panatech.pk/my-account/">
+				<span class="wd-tools-icon"></span>
+				<span class="wd-toolbar-label">
+					My account				</span>
+			</a>
+		</div>
+				</div>
+		
+<div class="joinchat joinchat--left joinchat--btn" data-settings='{"telephone":"923225558333","mobile_only":false,"button_delay":3,"whatsapp_web":false,"qr":false,"message_views":2,"message_delay":-10,"message_badge":false,"message_send":"","message_hash":""}' hidden aria-hidden="false">
+	<div class="joinchat__button" role="button" tabindex="0" aria-label="WhatsApp contact">
+							</div>
+			</div>
+			<script>
+				const lazyloadRunObserver = () => {
+					const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+					const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+						entries.forEach( ( entry ) => {
+							if ( entry.isIntersecting ) {
+								let lazyloadBackground = entry.target;
+								if( lazyloadBackground ) {
+									lazyloadBackground.classList.add( 'e-lazyloaded' );
+								}
+								lazyloadBackgroundObserver.unobserve( entry.target );
+							}
+						});
+					}, { rootMargin: '200px 0px 200px 0px' } );
+					lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+						lazyloadBackgroundObserver.observe( lazyloadBackground );
+					} );
+				};
+				const events = [
+					'DOMContentLoaded',
+					'elementor/lazyload/observe',
+				];
+				events.forEach( ( event ) => {
+					document.addEventListener( event, lazyloadRunObserver );
+				} );
+			</script>
+				<script type='text/javascript'>
+		(function () {
+			var c = document.body.className;
+			c = c.replace(/woocommerce-no-js/, 'woocommerce-js');
+			document.body.className = c;
+		})();
+	</script>
+	<link rel='stylesheet' id='wc-blocks-style-css' href='https://panatech.pk/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks.css?ver=wc-10.4.3' type='text/css' media='all' />
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){margin-left: auto !important;margin-right: auto !important;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}a:where(:not(.wp-element-button)){text-decoration: none;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;line-height: inherit;padding: calc(0.667em + 2px) calc(1.333em + 2px);text-decoration: none;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+</style>
+<link rel='stylesheet' id='berocket-label-font-Acme-css' href='//fonts.googleapis.com/css?family=Acme&#038;ver=6.8.3' type='text/css' media='all' />
+<link rel='stylesheet' id='berocket-label-font-Actor-css' href='//fonts.googleapis.com/css?family=Actor&#038;ver=6.8.3' type='text/css' media='all' />
+<link rel='stylesheet' id='joinchat-css' href='https://panatech.pk/wp-content/plugins/creame-whatsapp-me/public/css/joinchat-btn.min.css?ver=6.0.8' type='text/css' media='all' />
+<script type="text/javascript" id="wd-update-cart-fragments-fix-js-extra">
+/* <![CDATA[ */
+var wd_cart_fragments_params = {"ajax_url":"\/wp-admin\/admin-ajax.php","wc_ajax_url":"\/?wc-ajax=%%endpoint%%","cart_hash_key":"wc_cart_hash_74d7d3f6555a1fde32ccc9ad0c482a6a","fragment_name":"wc_fragments_74d7d3f6555a1fde32ccc9ad0c482a6a","request_timeout":"5000"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/wc/updateCartFragmentsFix.js?ver=8.2.7" id="wd-update-cart-fragments-fix-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/metform/public/assets/lib/cute-alert/cute-alert.js?ver=4.0.6" id="cute-alert-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.33.4" id="elementor-webpack-runtime-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.33.4" id="elementor-frontend-modules-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3" id="jquery-ui-core-js"></script>
+<script type="text/javascript" id="elementor-frontend-js-before">
+/* <![CDATA[ */
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"3.33.4","is_static":false,"experimentalFeatures":{"additional_custom_breakpoints":true,"theme_builder_v2":true,"home_screen":true,"global_classes_should_enforce_capabilities":true,"e_variables":true,"cloud-library":true,"e_opt_in_v4_page":true,"import-export-customization":true},"urls":{"assets":"https:\/\/panatech.pk\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/panatech.pk\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/panatech.pk\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"1146b2434c"},"swiperClass":"swiper","settings":{"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","woocommerce_notices_elements":[]},"post":{"id":0,"title":"Page not found &#8211; Panatech International","excerpt":""}};
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"3.33.4","is_static":false,"experimentalFeatures":{"additional_custom_breakpoints":true,"theme_builder_v2":true,"home_screen":true,"global_classes_should_enforce_capabilities":true,"e_variables":true,"cloud-library":true,"e_opt_in_v4_page":true,"import-export-customization":true},"urls":{"assets":"https:\/\/panatech.pk\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/panatech.pk\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/panatech.pk\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"1146b2434c"},"swiperClass":"swiper","settings":{"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","woocommerce_notices_elements":[]},"post":{"id":0,"title":"Page not found &#8211; Panatech International","excerpt":""}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.33.4" id="elementor-frontend-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/elementskit-lite/libs/framework/assets/js/frontend-script.js?ver=3.7.3" id="elementskit-framework-js-frontend-js"></script>
+<script type="text/javascript" id="elementskit-framework-js-frontend-js-after">
+/* <![CDATA[ */
+		var elementskit = {
+			resturl: 'https://panatech.pk/wp-json/elementskit/v1/',
+		}
+
+		
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/elementskit-lite/widgets/init/assets/js/widget-scripts.js?ver=3.7.3" id="ekit-widget-scripts-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/creame-whatsapp-me/public/js/joinchat.min.js?ver=6.0.8" id="joinchat-js" defer="defer" data-wp-strategy="defer"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=10.4.3" id="sourcebuster-js-js"></script>
+<script type="text/javascript" id="wc-order-attribution-js-extra">
+/* <![CDATA[ */
+var wc_order_attribution = {"params":{"lifetime":1.0e-5,"session":30,"base64":false,"ajaxurl":"https:\/\/panatech.pk\/wp-admin\/admin-ajax.php","prefix":"wc_order_attribution_","allowTracking":true},"fields":{"source_type":"current.typ","referrer":"current_add.rf","utm_campaign":"current.cmp","utm_source":"current.src","utm_medium":"current.mdm","utm_content":"current.cnt","utm_id":"current.id","utm_term":"current.trm","utm_source_platform":"current.plt","utm_creative_format":"current.fmt","utm_marketing_tactic":"current.tct","session_entry":"current_add.ep","session_start_time":"current_add.fd","session_pages":"session.pgs","session_count":"udata.vst","user_agent":"udata.uag"}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=10.4.3" id="wc-order-attribution-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/cart-for-woocommerce/assets/addon/embla-carousel.min.js?ver=1.9.1" id="fkcart-carousel-js"></script>
+<script type="text/javascript" id="fkcart-script-js-extra">
+/* <![CDATA[ */
+var fkcart_app_data = {"ajax_nonce":"93014c95e0","is_preview":"","ajax_url":"https:\/\/panatech.pk\/wp-admin\/admin-ajax.php","force_open_cart":"no","open_side_cart":"no","should_open_cart":"yes","is_cart":"","is_shop":"","is_single_product":"","need_extra_slide_cart_ajax":"no","ajax_add_to_cart":"no","wc_endpoints":{"fkcart_get_slide_cart":"\/?wc-ajax=fkcart_get_slide_cart","fkcart_add_item":"\/?wc-ajax=fkcart_add_item","fkcart_update_item":"\/?wc-ajax=fkcart_update_item","fkcart_remove_item":"\/?wc-ajax=fkcart_remove_item","fkcart_apply_coupon":"\/?wc-ajax=fkcart_apply_coupon","fkcart_remove_coupon":"\/?wc-ajax=fkcart_remove_coupon","fkcart_quick_view":"\/?wc-ajax=fkcart_quick_view","fkcart_update_attributes":"\/?wc-ajax=fkcart_update_attributes","fkcart_add_spl_addon":"\/?wc-ajax=fkcart_add_spl_addon","fkcart_remove_spl_addon":"\/?wc-ajax=fkcart_remove_spl_addon"},"update_side_cart_on_load":"no","trigger_slide_cart_class":[".cart-item .header-cart-link",".et-cart-info","#mini-cart .cart-head span.cart-icon",".site-header-cart .cart-click",".wcmenucart",".wd-header-cart"],"cart_hash_key":"fkcart_hash_74d7d3f6555a1fde32ccc9ad0c482a6a","fragment_name":"fkcart_fragments_74d7d3f6555a1fde32ccc9ad0c482a6a","locale":"en_US","smart_buttons_wrapper":{"dynamic_buttons":{"#fkcart_fkwcs_smart_button":"#fkcart_fkwcs_smart_button"},"no_conflict_buttons":["#fkcart_paypalpayments_smart_button","#fkcart_pymntpl_paypal_payments_smart_button","#fkcart_fkwcs_smart_button_gpay"]},"cookie_names":{"quantity":"fkcart_cart_qty","cart_total":"fkcart_cart_total"}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/cart-for-woocommerce/assets/js/cart.min.js?ver=1.9.1" id="fkcart-script-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.30.0" id="elementor-pro-webpack-runtime-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6" id="wp-hooks-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-includes/js/dist/i18n.min.js?ver=5e580eb46a90c2b997e6" id="wp-i18n-js"></script>
+<script type="text/javascript" id="wp-i18n-js-after">
+/* <![CDATA[ */
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+/* ]]> */
+</script>
+<script type="text/javascript" id="elementor-pro-frontend-js-before">
+/* <![CDATA[ */
+var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/panatech.pk\/wp-admin\/admin-ajax.php","nonce":"1249029564","urls":{"assets":"https:\/\/panatech.pk\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/panatech.pk\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":false},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"woocommerce":{"menu_cart":{"cart_page_url":"https:\/\/panatech.pk\/cart\/","checkout_page_url":"https:\/\/panatech.pk\/checkout\/","fragments_nonce":"7743ef1b59"}},"facebook_sdk":{"lang":"en_US","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/panatech.pk\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
+var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/panatech.pk\/wp-admin\/admin-ajax.php","nonce":"1249029564","urls":{"assets":"https:\/\/panatech.pk\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/panatech.pk\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":false},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"woocommerce":{"menu_cart":{"cart_page_url":"https:\/\/panatech.pk\/cart\/","checkout_page_url":"https:\/\/panatech.pk\/checkout\/","fragments_nonce":"7743ef1b59"}},"facebook_sdk":{"lang":"en_US","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/panatech.pk\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=3.30.0" id="elementor-pro-frontend-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=3.30.0" id="pro-elements-handlers-js"></script>
+<script type="text/javascript" id="jetwoo-widgets-for-elementor-js-extra">
+/* <![CDATA[ */
+var jetWooWidgetsData = [];
+var jetWooWidgetsData = [];
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/jetwoo-widgets-for-elementor/assets/js/jet-woo-widgets.js?ver=1.1.9" id="jetwoo-widgets-for-elementor-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/jetwoo-widgets-for-elementor/assets/lib/slick/slick.min.js?ver=1.8.1" id="jquery-slick-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/elementskit-lite/widgets/init/assets/js/animate-circle.min.js?ver=3.7.3" id="animate-circle-js"></script>
+<script type="text/javascript" id="elementskit-elementor-js-extra">
+/* <![CDATA[ */
+var ekit_config = {"ajaxurl":"https:\/\/panatech.pk\/wp-admin\/admin-ajax.php","nonce":"cb233eb19c"};
+var ekit_config = {"ajaxurl":"https:\/\/panatech.pk\/wp-admin\/admin-ajax.php","nonce":"cb233eb19c"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/elementskit-lite/widgets/init/assets/js/elementor.js?ver=3.7.3" id="elementskit-elementor-js"></script>
+<script type="text/javascript" id="woodmart-theme-js-extra">
+/* <![CDATA[ */
+var woodmart_settings = {"menu_storage_key":"woodmart_9a2e3556a0811c0540cf488d5edac87b","ajax_dropdowns_save":"1","photoswipe_close_on_scroll":"1","woocommerce_ajax_add_to_cart":"yes","variation_gallery_storage_method":"new","elementor_no_gap":"enabled","adding_to_cart":"Processing","added_to_cart":"Product was successfully added to your cart.","continue_shopping":"Continue shopping","view_cart":"View Cart","go_to_checkout":"Checkout","loading":"Loading...","countdown_days":"days","countdown_hours":"hr","countdown_mins":"min","countdown_sec":"sc","cart_url":"https:\/\/panatech.pk\/cart\/","ajaxurl":"https:\/\/panatech.pk\/wp-admin\/admin-ajax.php","add_to_cart_action":"widget","added_popup":"no","categories_toggle":"yes","enable_popup":"no","popup_delay":"2000","popup_event":"time","popup_scroll":"1000","popup_pages":"0","promo_popup_hide_mobile":"yes","product_images_captions":"no","ajax_add_to_cart":"1","all_results":"View all results","zoom_enable":"yes","ajax_scroll":"yes","ajax_scroll_class":".wd-page-content","ajax_scroll_offset":"100","infinit_scroll_offset":"300","product_slider_auto_height":"no","price_filter_action":"click","product_slider_autoplay":"","close":"Close (Esc)","share_fb":"Share on Facebook","pin_it":"Pin it","tweet":"Share on X","download_image":"Download image","off_canvas_column_close_btn_text":"Close","cookies_version":"1","header_banner_version":"1","promo_version":"1","header_banner_close_btn":"yes","header_banner_enabled":"no","whb_header_clone":"\n\t<div class=\"whb-sticky-header whb-clone whb-main-header {{wrapperClasses}}\">\n\t\t<div class=\"{{cloneClass}}\">\n\t\t\t<div class=\"container\">\n\t\t\t\t<div class=\"whb-flex-row whb-general-header-inner\">\n\t\t\t\t\t<div class=\"whb-column whb-col-left whb-visible-lg\">\n\t\t\t\t\t\t{{.site-logo}}\n\t\t\t\t\t<\/div>\n\t\t\t\t\t<div class=\"whb-column whb-col-center whb-visible-lg\">\n\t\t\t\t\t\t{{.wd-header-main-nav}}\n\t\t\t\t\t<\/div>\n\t\t\t\t\t<div class=\"whb-column whb-col-right whb-visible-lg\">\n\t\t\t\t\t\t{{.wd-header-my-account}}\n\t\t\t\t\t\t{{.wd-header-search:not(.wd-header-search-mobile)}}\n\t\t\t\t\t\t{{.wd-header-wishlist}}\n\t\t\t\t\t\t{{.wd-header-compare}}\n\t\t\t\t\t\t{{.wd-header-cart}}\n\t\t\t\t\t\t{{.wd-header-fs-nav}}\n\t\t\t\t\t<\/div>\n\t\t\t\t\t{{.whb-mobile-left}}\n\t\t\t\t\t{{.whb-mobile-center}}\n\t\t\t\t\t{{.whb-mobile-right}}\n\t\t\t\t<\/div>\n\t\t\t<\/div>\n\t\t<\/div>\n\t<\/div>\n","pjax_timeout":"5000","split_nav_fix":"","shop_filters_close":"no","woo_installed":"1","base_hover_mobile_click":"yes","centered_gallery_start":"1","quickview_in_popup_fix":"","one_page_menu_offset":"150","hover_width_small":"1","is_multisite":"","current_blog_id":"1","swatches_scroll_top_desktop":"no","swatches_scroll_top_mobile":"no","lazy_loading_offset":"0","add_to_cart_action_timeout":"yes","add_to_cart_action_timeout_number":"3","single_product_variations_price":"no","google_map_style_text":"Custom style","quick_shop":"yes","sticky_product_details_offset":"150","sticky_add_to_cart_offset":"250","sticky_product_details_different":"100","preloader_delay":"300","comment_images_upload_size_text":"Some files are too large. Allowed file size is 1 MB.","comment_images_count_text":"You can upload up to 3 images to your review.","single_product_comment_images_required":"no","comment_required_images_error_text":"Image is required.","comment_images_upload_mimes_text":"You are allowed to upload images only in png, jpeg formats.","comment_images_added_count_text":"Added %s image(s)","comment_images_upload_size":"1048576","comment_images_count":"3","search_input_padding":"no","comment_images_upload_mimes":{"jpg|jpeg|jpe":"image\/jpeg","png":"image\/png"},"home_url":"https:\/\/panatech.pk\/","shop_url":"https:\/\/panatech.pk\/shop\/","age_verify":"no","banner_version_cookie_expires":"60","promo_version_cookie_expires":"7","age_verify_expires":"30","countdown_timezone":"GMT","cart_redirect_after_add":"no","swatches_labels_name":"no","product_categories_placeholder":"Select a category","product_categories_no_results":"No matches found","cart_hash_key":"wc_cart_hash_74d7d3f6555a1fde32ccc9ad0c482a6a","fragment_name":"wc_fragments_74d7d3f6555a1fde32ccc9ad0c482a6a","photoswipe_template":"<div class=\"pswp\" aria-hidden=\"true\" role=\"dialog\" tabindex=\"-1\"><div class=\"pswp__bg\"><\/div><div class=\"pswp__scroll-wrap\"><div class=\"pswp__container\"><div class=\"pswp__item\"><\/div><div class=\"pswp__item\"><\/div><div class=\"pswp__item\"><\/div><\/div><div class=\"pswp__ui pswp__ui--hidden\"><div class=\"pswp__top-bar\"><div class=\"pswp__counter\"><\/div><button class=\"pswp__button pswp__button--close\" title=\"Close (Esc)\"><\/button> <button class=\"pswp__button pswp__button--share\" title=\"Share\"><\/button> <button class=\"pswp__button pswp__button--fs\" title=\"Toggle fullscreen\"><\/button> <button class=\"pswp__button pswp__button--zoom\" title=\"Zoom in\/out\"><\/button><div class=\"pswp__preloader\"><div class=\"pswp__preloader__icn\"><div class=\"pswp__preloader__cut\"><div class=\"pswp__preloader__donut\"><\/div><\/div><\/div><\/div><\/div><div class=\"pswp__share-modal pswp__share-modal--hidden pswp__single-tap\"><div class=\"pswp__share-tooltip\"><\/div><\/div><button class=\"pswp__button pswp__button--arrow--left\" title=\"Previous (arrow left)\"><\/button> <button class=\"pswp__button pswp__button--arrow--right\" title=\"Next (arrow right)>\"><\/button><div class=\"pswp__caption\"><div class=\"pswp__caption__center\"><\/div><\/div><\/div><\/div><\/div>","load_more_button_page_url":"yes","load_more_button_page_url_opt":"yes","menu_item_hover_to_click_on_responsive":"no","clear_menu_offsets_on_resize":"yes","three_sixty_framerate":"60","three_sixty_prev_next_frames":"5","ajax_search_delay":"300","animated_counter_speed":"3000","site_width":"1222","cookie_secure_param":"1","cookie_path":"\/","theme_dir":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart","slider_distortion_effect":"sliderWithNoise","current_page_builder":"elementor","collapse_footer_widgets":"yes","carousel_breakpoints":{"1025":"lg","768.98":"md","0":"sm"},"grid_gallery_control":"hover","grid_gallery_enable_arrows":"none","ajax_shop":"1","add_to_cart_text":"Add to cart","mobile_navigation_drilldown_back_to":"Back to %s","mobile_navigation_drilldown_back_to_main_menu":"Back to menu","mobile_navigation_drilldown_back_to_categories":"Back to categories","search_history_title":"Search history","search_history_clear_all":"Clear","search_history_items_limit":"5","swiper_prev_slide_msg":"Previous slide","swiper_next_slide_msg":"Next slide","swiper_first_slide_msg":"This is the first slide","swiper_last_slide_msg":"This is the last slide","swiper_pagination_bullet_msg":"Go to slide {{index}}","swiper_slide_label_msg":"{{index}} \/ {{slidesLength}}","tooltip_left_selector":".wd-buttons[class*=\"wd-pos-r\"] .wd-action-btn, .wd-portfolio-btns .portfolio-enlarge","tooltip_top_selector":".wd-tooltip, .wd-buttons:not([class*=\"wd-pos-r\"]) > .wd-action-btn, body:not(.catalog-mode-on):not(.login-see-prices) .wd-hover-base .wd-bottom-actions .wd-action-btn.wd-style-icon, .wd-hover-base .wd-compare-btn, body:not(.logged-in) .wd-review-likes a","ajax_links":".wd-nav-product-cat a, .wd-page-wrapper .widget_product_categories a, .widget_layered_nav_filters a, .woocommerce-widget-layered-nav a, .filters-area:not(.custom-content) a, body.post-type-archive-product:not(.woocommerce-account) .woocommerce-pagination a, body.tax-product_cat:not(.woocommerce-account) .woocommerce-pagination a, .wd-shop-tools a:not([rel=\"v:url\"]), .woodmart-woocommerce-layered-nav a, .woodmart-price-filter a, .wd-clear-filters a, .woodmart-woocommerce-sort-by a, .woocommerce-widget-layered-nav-list a, .wd-widget-stock-status a, .widget_nav_mega_menu a, .wd-products-shop-view a, .wd-products-per-page a, .wd-cat a, body[class*=\"tax-pa_\"] .woocommerce-pagination a, .wd-product-category-filter a, .widget_brand_nav a","wishlist_expanded":"no","wishlist_show_popup":"enable","wishlist_page_nonce":"167810885c","wishlist_fragments_nonce":"1b30db104b","wishlist_remove_notice":"Do you really want to remove these products?","wishlist_hash_name":"woodmart_wishlist_hash_d168f84781cbb68ad9c93a53f6cbf26a","wishlist_fragment_name":"woodmart_wishlist_fragments_d168f84781cbb68ad9c93a53f6cbf26a","wishlist_save_button_state":"no","is_criteria_enabled":"","summary_criteria_ids":"","review_likes_tooltip":"Please log in to rate reviews.","vimeo_library_url":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/js\/libs\/vimeo-player.min.js","reviews_criteria_rating_required":"no","is_rating_summary_filter_enabled":""};
+var woodmart_page_css = {"wd-style-base-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/base.min.css","wd-helpers-wpb-elem-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/helpers-wpb-elem.min.css","wd-page-404-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/page-404.min.css","wd-revolution-slider-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/int-rev-slider.min.css","wd-woo-payments-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/int-woo-payments.min.css","wd-elementor-base-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/int-elem-base.min.css","wd-elementor-pro-base-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/int-elementor-pro.min.css","wd-woocommerce-base-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/woocommerce-base.min.css","wd-mod-star-rating-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/mod-star-rating.min.css","wd-woocommerce-block-notices-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/woo-mod-block-notices.min.css","wd-wp-blocks-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/wp-blocks.min.css","wd-header-base-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/header-base.min.css","wd-mod-tools-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/mod-tools.min.css","wd-header-elements-base-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/header-el-base.min.css","wd-social-icons-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/el-social-icons.min.css","wd-header-search-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/header-el-search.min.css","wd-header-search-form-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/header-el-search-form.min.css","wd-wd-search-form-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/wd-search-form.min.css","wd-wd-search-results-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/wd-search-results.min.css","wd-wd-search-dropdown-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/wd-search-dropdown.min.css","wd-wd-search-cat-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/wd-search-cat.min.css","wd-button-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/el-button.min.css","wd-header-my-account-dropdown-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/header-el-my-account-dropdown.min.css","wd-woo-mod-login-form-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/woo-mod-login-form.min.css","wd-header-my-account-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/header-el-my-account.min.css","wd-header-mobile-nav-dropdown-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/header-el-mobile-nav-dropdown.min.css","wd-header-cart-side-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/header-el-cart-side.min.css","wd-woo-mod-quantity-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/woo-mod-quantity.min.css","wd-header-cart-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/header-el-cart.min.css","wd-widget-shopping-cart-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/woo-widget-shopping-cart.min.css","wd-widget-product-list-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/woo-widget-product-list.min.css","wd-widget-collapse-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/opt-widget-collapse.min.css","wd-footer-base-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/footer-base.min.css","wd-scroll-top-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/opt-scrolltotop.min.css","wd-bottom-toolbar-css":"https:\/\/panatech.pk\/wp-content\/themes\/woodmart\/css\/parts\/opt-bottom-toolbar.min.css"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/global/helpers.min.js?ver=8.2.7" id="woodmart-theme-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/wc/woocommerceNotices.min.js?ver=8.2.7" id="wd-woocommerce-notices-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/header/headerBuilder.min.js?ver=8.2.7" id="wd-header-builder-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/libs/autocomplete.min.js?ver=8.2.7" id="wd-autocomplete-library-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/global/ajaxSearch.min.js?ver=8.2.7" id="wd-ajax-search-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/global/clearSearch.min.js?ver=8.2.7" id="wd-clear-search-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/menu/searchCatDropdown.min.js?ver=8.2.7" id="wd-simple-dropdown-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/menu/menuSetUp.min.js?ver=8.2.7" id="wd-menu-setup-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/wc/loginDropdown.min.js?ver=8.2.7" id="wd-login-dropdown-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/wc/miniCartQuantity.min.js?ver=8.2.7" id="wd-mini-cart-quantity-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/wc/woocommerceQuantity.min.js?ver=8.2.7" id="wd-woocommerce-quantity-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/wc/onRemoveFromCart.min.js?ver=8.2.7" id="wd-on-remove-from-cart-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/menu/menuOffsets.min.js?ver=8.2.7" id="wd-menu-offsets-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/wc/wishlist.min.js?ver=8.2.7" id="wd-wishlist-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/global/widgetCollapse.min.js?ver=8.2.7" id="wd-widget-collapse-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/global/scrollTop.min.js?ver=8.2.7" id="wd-scroll-top-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/menu/mobileNavigation.min.js?ver=8.2.7" id="wd-mobile-navigation-js"></script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/themes/woodmart/js/scripts/wc/cartWidget.min.js?ver=8.2.7" id="wd-cart-widget-js"></script>
+<script type="text/javascript" id="wc-cart-fragments-js-extra">
+/* <![CDATA[ */
+var wc_cart_fragments_params = {"ajax_url":"\/wp-admin\/admin-ajax.php","wc_ajax_url":"\/?wc-ajax=%%endpoint%%","cart_hash_key":"wc_cart_hash_74d7d3f6555a1fde32ccc9ad0c482a6a","fragment_name":"wc_fragments_74d7d3f6555a1fde32ccc9ad0c482a6a","request_timeout":"5000"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://panatech.pk/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js?ver=10.4.3" id="wc-cart-fragments-js" defer="defer" data-wp-strategy="defer"></script>
+<div id="fkcart-floating-toggler" class="fkcart-toggler fkcart-should-hide" data-position="bottom-right">
+    <div class="fkcart-floating-icon">
+		<svg data-icon='cart-1' width="36" height="36" viewBox="0 0 24 24" class="fkcart-icon-checkout" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M2 2.71411C2 2.31972 2.31972 2 2.71411 2H3.34019C4.37842 2 4.97454 2.67566 5.31984 3.34917C5.55645 3.8107 5.72685 4.37375 5.86764 4.86133H20.5709C21.5186 4.86133 22.2035 5.7674 21.945 6.67914L19.809 14.2123C19.4606 15.4413 18.3384 16.2896 17.0609 16.2896H9.80665C8.51866 16.2896 7.39 15.4276 7.05095 14.185L6.13344 10.8225C6.12779 10.8073 6.12262 10.7917 6.11795 10.7758L4.64782 5.78023C4.59738 5.61449 4.55096 5.45386 4.50614 5.29878C4.36354 4.80529 4.23716 4.36794 4.04891 4.00075C3.82131 3.55681 3.61232 3.42822 3.34019 3.42822H2.71411C2.31972 3.42822 2 3.1085 2 2.71411ZM7.49529 10.3874L8.4288 13.8091C8.59832 14.4304 9.16266 14.8613 9.80665 14.8613H17.0609C17.6997 14.8613 18.2608 14.4372 18.435 13.8227L20.5709 6.28955H6.28975L7.49529 10.3874ZM12.0017 19.8577C12.0017 21.0408 11.0426 22 9.85941 22C8.67623 22 7.71708 21.0408 7.71708 19.8577C7.71708 18.6745 8.67623 17.7153 9.85941 17.7153C11.0426 17.7153 12.0017 18.6745 12.0017 19.8577ZM10.5735 19.8577C10.5735 19.4633 10.2538 19.1436 9.85941 19.1436C9.46502 19.1436 9.1453 19.4633 9.1453 19.8577C9.1453 20.2521 9.46502 20.5718 9.85941 20.5718C10.2538 20.5718 10.5735 20.2521 10.5735 19.8577ZM19.1429 19.8577C19.1429 21.0408 18.1837 22 17.0005 22C15.8173 22 14.8582 21.0408 14.8582 19.8577C14.8582 18.6745 15.8173 17.7153 17.0005 17.7153C18.1837 17.7153 19.1429 18.6745 19.1429 19.8577ZM17.7146 19.8577C17.7146 19.4633 17.3949 19.1436 17.0005 19.1436C16.6061 19.1436 16.2864 19.4633 16.2864 19.8577C16.2864 20.2521 16.6061 20.5718 17.0005 20.5718C17.3949 20.5718 17.7146 20.2521 17.7146 19.8577Z" fill="currentColor"></path>
+</svg>    </div>
+    <div class="fkcart-item-count" id="fkit-floating-count" data-item-count="0">0</div>
+</div>
+            <div id="fkcart-modal" class="fkcart-modal" data-upsell-style="style3">
+                <div class="fkcart-modal-container" data-direction="ltr" data-slider-pos="bottom-right">
+					<div class="fkcart-preview-ui fkcart-preview-loading">
+    <!-- START: Modal Header -->
+    <div class="fkcart-slider-header">
+        <div class="fkcart-slider-heading fkcart-panel">
+            <div class="fkcart-title fkcart-shimmer"></div>
+            <div class="fkcart-modal-close">
+				    <svg width="20" height="20" viewBox="0 0 24 24" class="fkcart-icon-close" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4.1518 4.31359L4.22676 4.22676C4.50161 3.9519 4.93172 3.92691 5.2348 4.1518L5.32163 4.22676L12 10.9048L18.6784 4.22676C18.9807 3.92441 19.4709 3.92441 19.7732 4.22676C20.0756 4.5291 20.0756 5.01929 19.7732 5.32163L13.0952 12L19.7732 18.6784C20.0481 18.9532 20.0731 19.3833 19.8482 19.6864L19.7732 19.7732C19.4984 20.0481 19.0683 20.0731 18.7652 19.8482L18.6784 19.7732L12 13.0952L5.32163 19.7732C5.01929 20.0756 4.5291 20.0756 4.22676 19.7732C3.92441 19.4709 3.92441 18.9807 4.22676 18.6784L10.9048 12L4.22676 5.32163C3.9519 5.04678 3.92691 4.61667 4.1518 4.31359L4.22676 4.22676L4.1518 4.31359Z" fill="currentColor"></path>
+    </svg>
+	            </div>
+        </div>
+    </div>
+    <!-- END: Modal Header -->
+
+    <!-- START: Modal Body -->
+    <div class="fkcart-slider-body">
+        <!-- START: Reward -->
+        <div class="fkcart-reward-panel fkcart-panel" style="padding-top:0;">
+            <div class="fkcart-reward-message fkcart-shimmer"></div>
+            <div class="fkcart-progress-wrap fkcart-shimmer"></div>
+            <!-- START: Cart Item -->
+            <div class="fkcart-item-wrap fkcart-pt-16">
+                <div class="fkcart--item fkcart-panel" style="padding:0;    margin: 0;">
+                    <div class="fkcart-image-wrapper fkcart-shimmer" tabindex="-1" aria-hidden="true"></div>
+                    <div class="fkcart-item-info">
+                        <div class="fkcart-item-meta">
+                            <div class="fkcart-item-title fkcart-shimmer"></div>
+                        </div>
+                        <div class="fkcart-line-item">
+                            <div class="fkcart-quantity-selector fkcart-shimmer"></div>
+                        </div>
+                    </div>
+                    <div class="fkcart-item-misc">
+                        <div class="fkcart-item-price fkcart-shimmer" style="margin-left:auto"></div>
+
+                    </div>
+                </div>
+
+            </div>
+            <!-- END: Cart Item -->
+        </div>
+        <!-- END: Reward -->
+
+
+    </div>
+    <!-- END: Modal Header -->
+
+    <!-- START: Modal Footer -->
+    <div class="fkcart-slider-footer">
+        <!-- START: Upsell style 1 -->
+        <div class="fkcart-item-wrap fkcart-carousel-wrap fkcart-upsell-style1" style="background:#fff; display:none;   margin-bottom: 16px;">
+            <div class="fkcart--item-heading fkcart-upsell-heading fkcart-t--center fkcart-panel">
+                <div class="fkcart-shimmer" style="width:50%;height:16px"></div>
+            </div>
+            <div class="fkcart-carousel fkcart-panel">
+                <div class="fkcart-carousel__viewport" data-slide-item="1" data-count="5">
+                    <div class="fkcart-carousel__container">
+                        <div class="fkcart--item fkcart-carousel__slide" data-key="14">
+                            <div class="fkcart-shimmer fkcart-image-wrapper" tabindex="-1" aria-hidden="true"></div>
+                            <div class="fkcart-item-info">
+                                <div class="fkcart-item-meta">
+                                    <div class="fkcart-item-title fkcart-shimmer" style="width:60%;height:16px"></div>
+                                    <div class="fkcart-shimmer" style="width:56px;height:30px;margin-top:14px"></div>
+                                </div>
+                            </div>
+                            <div class="fkcart-item-misc">
+                                <div class="fkcart-item-price fkcart-shimmer" style="width:45px;height:18px"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="fkcart-carousel-dots"></div>
+            </div>
+        </div>
+        <!-- END: Upsell style 1 -->
+
+        <!-- START: Upsell style 2 -->
+        <div class="fkcart-item-wrap fkcart-carousel-wrap fkcart-upsell-style2" style="background:#fff">
+            <div class="fkcart--item-heading fkcart-upsell-heading fkcart-t--center fkcart-panel">
+                <div class="fkcart-shimmer" style="width:50%;height:16px"></div>
+            </div>
+            <div class="fkcart-carousel fkcart-panel">
+                <div class="fkcart-carousel__viewport" data-slide-item="1" data-count="5">
+                    <div class="fkcart-carousel__container">
+                        <div class="fkcart--item fkcart-carousel__slide">
+                            <div class="fkcart-image-wrapper fkcart-shimmer" tabindex="-1" aria-hidden="true"></div>
+                            <div class="fkcart-item-info">
+                                <div class="fkcart-item-meta fkcart-shimmer" style="width:60%;height:16px;margin:0 auto"></div>
+                            </div>
+                            <div class="fkcart-shimmer" data-id="14" style="width:100%;height:24px;margin:10px 0 0"></div>
+                        </div>
+                        <div class="fkcart--item fkcart-carousel__slide">
+                            <div class="fkcart-image-wrapper fkcart-shimmer" tabindex="-1" aria-hidden="true"></div>
+                            <div class="fkcart-item-info">
+                                <div class="fkcart-item-meta fkcart-shimmer" style="width:60%;height:16px;margin:0 auto"></div>
+                            </div>
+                            <div class="fkcart-shimmer" data-id="14" style="width:100%;height:24px;margin:10px 0 0"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="fkcart-carousel-dots"></div>
+            </div>
+        </div>
+        <!-- END: Upsell style 2 -->
+
+        <!-- START: Upsell Style 3 -->
+        <div class="fkcart-drawer fkcart-drawer-upsells fkcart-upsell-style3">
+            <div class="fkcart-drawer-container" style="background:#fff">
+                <div class="fkcart-drawer-wrap" style="background:#fff">
+                    <div class="fkcart-drawer-heading fkcart-upsell-heading fkcart-shimmer" style="height:16px;width:100%"></div>
+                    <div class="fkcart-drawer-items">
+                        <div class="fkcart-item-wrap">
+                            <div class="fkcart--item">
+                                <div class="fkcart-image-wrapper fkcart-shimmer" tabindex="-1" aria-hidden="true"></div>
+                                <div class="fkcart-item-info">
+                                    <div class="fkcart-item-meta">
+                                        <div class="fkcart-item-title">
+                                            <div class="fkcart-shimmer" style="width:80%;height:16px;"></div>
+                                        </div>
+                                        <div class="fkcart-item-price"><span class="fkcart-shimmer" style="width:44px;height:16px"></span></div>
+                                        <div class="fkcart-shimmer" data-id="14" style="width:56px;height:30px;margin-top:10px"></div>
+                                    </div>
+                                </div>
+                                <div class="fkcart-item-misc">
+                                    <div class="fkcart-item-price"><span class="fkcart-shimmer" style="width:44px;height:16px"></span></div>
+                                </div>
+                            </div>
+                            <div class="fkcart--item">
+                                <div class="fkcart-image-wrapper fkcart-shimmer" tabindex="-1" aria-hidden="true"></div>
+                                <div class="fkcart-item-info">
+                                    <div class="fkcart-item-meta">
+                                        <div class="fkcart-item-title">
+                                            <div class="fkcart-shimmer" style="width:80%;height:16px;"></div>
+                                        </div>
+                                        <div class="fkcart-item-price"><span class="fkcart-shimmer" style="width:44px;height:16px"></span></div>
+                                        <div class="fkcart-shimmer" data-id="14" style="width:56px;height:30px;margin-top:10px"></div>
+                                    </div>
+                                </div>
+                                <div class="fkcart-item-misc">
+                                    <div class="fkcart-item-price"><span class="fkcart-shimmer" style="width:44px;height:16px"></span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- END: Upsell Style 3 -->
+
+        <!-- START: COUPON -->
+        <div class="fkcart-coupon-area" style="margin-bottom: 8px;">
+            <div class="fkcart-panel" style="display:flex;justify-content:space-between">
+                <div class="fkcart-coupon-title fkcart-shimmer"></div>
+                <div class="fkcart-coupon-icon fkcart-shimmer"></div>
+            </div>
+        </div>
+        <!-- START: COUPON -->
+
+        <!-- START: Order Summary -->
+        <div class="fkcart-order-summary fkcart-panel ">
+            <div class="fkcart-order-summary-container">
+                <div class="fkcart-summary-line-item fkcart-subtotal-wrap" style="margin: 0 0 8px;">
+                    <div class="fkcart-summary-text fkcart-shimmer"></div>
+                    <div class="fkcart-summary-amount fkcart-shimmer"></div>
+                </div>
+
+                <div class="fkcart-text-light"></div>
+            </div>
+        </div>
+        <!-- END: Order Summary -->
+
+        <!-- START: Checkout Button -->
+        <div class="fkcart-checkout-wrap fkcart-panel">
+            <div class="fkcart-shimmer" style="width:100%;height:40px;margin:8px 0;"></div>
+
+        </div>
+        <!-- END: Checkout Button -->
+
+    </div>
+    <!-- START: Modal Footer -->
+
+</div>
+<div class="fkcart-modal-backdrop"></div>
+                </div>
+            </div>
+
+
+			</body>
+</html>
+
+
+<!-- Page cached by LiteSpeed Cache 7.6.2 on 2026-03-03 09:00:00 -->
